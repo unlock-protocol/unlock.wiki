@@ -11,8 +11,20 @@ The `<ContractName>.json` files in the `smart-contracts/build/contracts/` direct
 ### Existing Development Workflow
 This is a placeholder for a description of the existing CI process.
 
+### Desired Development Workflow
+Two areas that need some work for the blockchain-layer specifically are consistency and automation.
+ 
+The current deployed Unlock contract on the Rinkby network (networkID 3) was deployed without the use of zOS, and is therefore not upgradeable. It has served its purpose in allowing the front-end development to progress, but ideally, all future significant deployments should be managed through zOS for consistency, upgradeability, and also to become very familiar with the process prior to the first mainnet deployment.
+
+Ideally, changes to the smart contracts will be tested a few different ways. 
+- Locally, via running `npm run test` in the `smart-contracts` directory.
+- In the `unlock-app` directory by running `npm run test`.
+- Integration testing - The web app needs to be run and manually(for now) tested to make sure there are no breaking changes.
+- If all tests are passing a PR can be submitted which will trigger the current Travis CI process.
+- If all checks pass and the PR is merged into master, it would be optimal (at least for testnet deployments) for the new version of the contract to be pushed to the blockchain automatically using zos-cli or zos-lib as required.
+
 ### Questions:
 - Q: When zOS is used to deploy a contract, are the existing artifacts overwritten?
-- A: ?
+- A:?
 - Q: Running the command `zos init` in a new project will create a new, minimal truffle project with a `truffle.js` file and a `zos.json` file. What happens when zOS is used in an existing truffle project?
 - A: If a `truffle.js` file exists already zos will use it and will only create a `zos.json` file.
