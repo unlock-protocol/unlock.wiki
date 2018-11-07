@@ -9,6 +9,7 @@ The `<ContractName>.json` files in the `smart-contracts/build/contracts/` direct
  Using a blockchain brings with it some additional challenges when it comes to CI, as we're adding a new layer to the stack.
 
 ### Existing Development Workflow
+This is a placeholder for a description of the existing CI process.
 
 ### Questions:
 - Q: When zOS is used to deploy a contract, are the existing artifacts overwritten?
