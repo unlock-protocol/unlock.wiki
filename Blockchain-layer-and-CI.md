@@ -10,7 +10,8 @@ The `<ContractName>.json` files in the `smart-contracts/build/contracts/` direct
 
 ### Existing Development Workflow
 
-### Open Questions:
-- When zOS is used to deploy a contract, are the existing artifacts overwritten?
+### Questions:
+- Q: When zOS is used to deploy a contract, are the existing artifacts overwritten?
+- A: ?
 - Q: Running the command `zos init` in a new project will create a new, minimal truffle project with a `truffle.js` file and a `zos.json` file. What happens when zOS is used in an existing truffle project?
 - A: If a `truffle.js` file exists already zos will use it and will only create a `zos.json` file.
