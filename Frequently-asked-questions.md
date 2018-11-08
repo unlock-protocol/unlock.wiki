@@ -1,4 +1,4 @@
-# Fequently asked questions
+# Frequently Asked Questions
 
 These are questions that people ask a lot about Unlock. 
 
