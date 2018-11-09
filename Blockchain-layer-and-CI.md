@@ -9,8 +9,13 @@ The `<ContractName>.json` files in the `smart-contracts/build/contracts/` direct
  Using a blockchain brings with it some additional challenges when it comes to CI, as we're adding a new layer to the stack.
 
 ### Existing Development Workflow
-This is a placeholder for a description of the existing CI process.
-
+- Upon the submission of a PR, if the build is mergable, Travis takes over (config = `travis.yml`). 
+- Ganache is run in it’s own container. 
+- All the tests run in a seperate container built from `./docker/unlock.tests.dockerfile`. 
+- This container copies the entire unlock project into its newly created `/home/unlock` dir, sets that to be the WORKDIR, and runs the script `./tests.sh`. 
+- `./tests.sh` will have some additions to run the integration tests in the `./test` directory.
+- If all test pass, Travis updates the PR accordingly, making it mergeable pending review. 
+- If reviewed/accepted, the PR can be merged into master, triggering an automatic deployment to Staging on Netlify.
 ### Desired Development Workflow
 Two areas that need some work for the blockchain-layer specifically are consistency and automation.
  
@@ -20,7 +25,7 @@ Ideally, changes to the smart contracts will be tested a few different ways.
 - Locally, via running `npm run test` in the `smart-contracts` directory.
 - In the `unlock-app` directory by running `npm run test`.
 - Integration testing - The web app needs to be run and manually(for now) tested to make sure there are no breaking changes.
-- If all tests are passing a PR can be submitted which will trigger the current Travis CI process.
+- If all tests are passing a PR can be submitted which will trigger the current Travis CI process. For now, this PR should be tagged with "pleasetest", at least until we have solid integration-testing coverage.
 - If all checks pass and the PR is merged into master, it would be optimal (at least for testnet deployments) for the new version of the contract to be pushed to the blockchain automatically using zos-cli or zos-lib as required.
 
 ### Questions:
