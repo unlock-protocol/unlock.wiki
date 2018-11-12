@@ -2,7 +2,11 @@
 
 These are questions that people ask a lot about Unlock. 
 
-* How is Unlock making money?
+* Why is Unlock better for publishers, and for users?
+
+* Who is Unlock for?
+
+* How does Unlock make money?
 
 * Is Unlock "secure"?
 
