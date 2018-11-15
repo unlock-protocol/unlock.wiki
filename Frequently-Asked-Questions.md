@@ -16,4 +16,4 @@ These are questions that people ask a lot about Unlock.
 
 * Do I need a crypto-wallet to access the content of my favorite sites with a Lock?
 
-* Does Unlock work for mobile devices?
+* Does Unlock work on mobile devices?
