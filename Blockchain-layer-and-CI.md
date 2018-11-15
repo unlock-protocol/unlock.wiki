@@ -29,7 +29,9 @@ Ideally, changes to the smart contracts will be tested a few different ways.
 - If all checks pass and the PR is merged into master, it would be optimal (at least for testnet deployments) for the new version of the contract to be pushed to the blockchain automatically using zos-cli or zos-lib as required.
 
 ### Questions:
-- Q: When zOS is used to deploy a contract, are the existing artifacts overwritten?
-- A:?
+- Q: When zOS is used to deploy a contract to a "real" network, are the existing artifacts overwritten?
+- A ?
+- Q: When zOS is used to deploy a contract to a "development" network, are the existing artifacts overwritten?
+- A: A new zos deployment to a dev network (using ganache-cli, `--network development`) only creates a new (disposable) `zos.dev-1542305193871.json` file. It does not add a new entry to `build/contracts/Unlock.json`. `zos.dev-1542305193871.json` and `.zos.session` need to be cleaned up manually, but are already ignored by git.
 - Q: Running the command `zos init` in a new project will create a new, minimal truffle project with a `truffle.js` file and a `zos.json` file. What happens when zOS is used in an existing truffle project?
 - A: If a `truffle.js` file exists already zos will use it and will only create a `zos.json` file.
