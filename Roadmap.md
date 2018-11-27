@@ -1,5 +1,7 @@
 This document presents a brief Unlock roadmap and should guide our decisions.
 
+User definitions should be as specific and narrowly-defined as possible, so as to guide our research and help us allow the user to be our referee on product decisions.
+
 # Version 0
 
 ## User
