@@ -117,7 +117,7 @@ If you're just using `--network development` instead of rinkeby, you'll get a ne
 
 ### Questions:
 - Q: When zOS is used to deploy a contract to a "real" network, are the existing artifacts overwritten?
-- A ?
+- A This is touched on in https://github.com/zeppelinos/zos/issues/420. Basically, the address of the latest proxy created is stored in the corresponding truffle artifact.
 - Q: When zOS is used to deploy a contract to a "development" network, are the existing artifacts overwritten?
 - A: A new zos deployment to a dev network (using ganache-cli, `--network development`) only creates a new (disposable) `zos.dev-1542305193871.json` file. It does not add a new entry to `build/contracts/Unlock.json`. `zos.dev-1542305193871.json` and `.zos.session` need to be cleaned up manually, but are already ignored by git.
 - Q: Running the command `zos init` in a new project will create a new, minimal truffle project with a `truffle.js` file and a `zos.json` file. What happens when zOS is used in an existing truffle project?
