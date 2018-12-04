@@ -48,9 +48,9 @@ https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options
 ### Deployment
 
 - You're going to need an ethereum address on Rinkeby with a balance of ether to pay for the transaction fee. This is going to become the Owner/Administrator of the `Proxy` contract; We'll call it `address1`.
-- You'll also  need a second ethereum address on Rinkeby. It does not need to have a balance > 0. This is going to become the Owner of the `Unlock` logic contract; We'll call it `address2`.
+- You'll also need a second ethereum address on Rinkeby. It does not need to have a balance > 0. This is going to become the Owner of the `Unlock` logic contract; We'll call it `address2`.
 
-There are a few ways to approach importing an address into geth. We'll use the `personal.importRawKey` method. In metamask, select the address you want to use as `address1` and click on "Account Options", followed by "Account Details", then "Export Private Key". You'll need to enter your metamask password and will then be able to copy the private key and add it to the command below. You need to come up with a pass phrase and add it to the command below as well. (Keep track of this passphrase, as it is how you will be able to unlock your account in geth.)
+There are a few ways to approach importing an address into geth. We'll use the `personal.importRawKey` method. In metamask, select the address you want to use as `address1` and click on "Account Options", followed by "Account Details", then "Export Private Key". You'll need to enter your metamask password and will then be able to copy the private key and add it to the command below. You need to come up with a passphrase and add it to the command below as well. (Keep track of this passphrase, as it is how you will be able to unlock your account in geth.)
 
 In t2 , Run:
 
@@ -84,3 +84,14 @@ This adds the specified contract to the `zos.json` file. Next, run:
 This will return the deployed proxy's address, which will stay the same on this network even after upgrades to the logic contract (`Unlock.sol`). Some new files have been created for you in `./smart-contracts`. There is a `.zos.session` file which you can delete, and a `zos.rinkeby.json` file which is important to keep. As well as these files, `build/contracts/Unlock.json` should have been modified to reflect the new address on the rinkeby network (network_ID '4')
 
 If you're just using `--network development` instead of rinkeby, you'll get a new file created similar to this: `zos.dev-1542305193871.json`. These are disposable as well, and are ignored by git just like the `.zos.session` file.
+
+## zOS-Rinkeby-upgrade
+
+Upgrading the Unlock contract after changes to the contract requires the same setup steps as deploying did above, so you'll need to start your geth client in t1 and attach a geth console to it in t2.
+In t3, run:
+
+`zos session --network rinkeby --from <address1_here> --expires 3600`
+
+using the same proxy admin address you deployed with in place of <address1_here>.
+
+Next, run `zos push`, followed by `zos update Unlock`. That's it!
