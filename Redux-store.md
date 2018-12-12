@@ -1,6 +1,6 @@
-(this is pulled from [this issue](https://github.com/unlock-protocol/unlock/issues/349).)
+(This page is derived from [this issue](https://github.com/unlock-protocol/unlock/issues/349).)
 
-First of all: the blockchain is the source of truth (that's probably obvious). This means that transactions are the "atomic" unit of data. Each transaction may then include references to other objects.
+First of all: the blockchain is the source of truth for Unlock Protocol (that's probably obvious). This means that transactions are the "atomic" unit of data. Each transaction may then include references to other objects.
 
 Secondly it is important that all other objects are immediately created on the front end, without necessarily having been stored (or even been sent) to the backend. This is important to provide immediate feedback to users.
 
