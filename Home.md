@@ -14,6 +14,7 @@ Here are some places to get started:
 
 ### Development principles
 
+* [[Blockchain Details]]
 * [[Front end principles]]
 * [[Redux store]]
 * [[Deployments and Upgrades]] on the blockchain
