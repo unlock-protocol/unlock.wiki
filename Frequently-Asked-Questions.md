@@ -4,7 +4,7 @@ These are questions that people ask a lot about Unlock.
 
 ## Why is Unlock better for publishers, and for users?
 
-With Unlock, users and publishers don't go through a middleman. This means lower friction for the user, and both better conversions and prices for the publisher.
+With Unlock, users and publishers don't go through a middleman. This means lower friction for the user, and both better conversions and prices for the publisher. It also means that anyone can run Unlock's code - you don't have to use our service.
 
 ## Who is Unlock for?
 
