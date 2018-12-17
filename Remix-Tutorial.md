@@ -23,7 +23,7 @@ At the top right, make sure you're on the
 This is not going to compile at first, but it's an easy fix. You'll see some red compilation errors:
 "Unable to import "localhost/browser/Initializable.sol": File not found"
 
-The only thing we need to do is modify the file paths in our test edito (not in remix) to reflect the actual relative paths in the remix folder structure. For example, to fix the error above, In `Unlock.sol`, change `import "openzeppelin-eth/contracts/ownership/Ownable.sol";` to: `import "../browser/Ownable.sol";`. You'll need to do this everywhere we're importing `Ownable.so`l and `Initializable.sol`. Here's a handy list of places to make this change:
+The only thing we need to do is modify the file paths in our text editor (not in remix) to reflect the actual relative paths in the remix folder structure. For example, to fix the error above, In `Unlock.sol`, change `import "openzeppelin-eth/contracts/ownership/Ownable.sol";` to: `import "../browser/Ownable.sol";`. You'll need to do this everywhere we're importing `Ownable.so`l and `Initializable.sol`. Here's a handy list of places to make this change:
 - [ ] `Unlock.sol` => `import "../browser/Ownable.sol";` & `import "../browser/Initializable.sol";`
 - [ ] `ILockPublic.sol` => `import "../../browser/Ownable.sol";`
 - [ ] `Ownable.sol` => `import "./Initializable.sol";`
