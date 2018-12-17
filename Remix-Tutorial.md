@@ -8,9 +8,9 @@ To use the local version of Remix, run `npm run remix` in the `unlock/smart-cont
 
 
 ## Load Contracts
-At the top left click the small green link icon, then click "connect" in the pop-up. (The icon won't turn green till you've connected).
+At the top left click the small link icon, (6th from the left), then click "connect" in the pop-up. The icon should turn green once you've connected.
 
-This should make the "localhost" directory appear below "browser" and "config". This is a direct, read-only link to the `/smart-contracts/contracts` directory , which is where most of the contracts we'll need live. Most of them. To add more contracts, click the 2nd icon from the left (the folder), navigate to the contract file and add 2 contracts:
+This should make the "localhost" directory appear below "browser" and "config". This is a direct, read-only link to the `/smart-contracts/contracts` directory, which is where most of the contracts we'll need live. Most of them. To add more contracts, click the 2nd icon from the left (the folder), navigate to the contract file and add 2 contracts:
 - smart-contracts/node_modules/openzeppelin-eth/contracts/ownership/Ownable.sol
 - smart-contracts/node_modules/zos-lib/contracts/Initializable.sol
 
