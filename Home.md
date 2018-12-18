@@ -23,4 +23,4 @@ Here are some places to get started:
 * [[Blockchain Details]]
 * [[Front end principles]]
 * [[Redux store]]
-* [[Deployments and Upgrades]] on the blockchain
+* [[Smart Contracts Deployments and Upgrades]]
