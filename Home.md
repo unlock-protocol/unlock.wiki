@@ -1,6 +1,6 @@
 # Welcome to the Unlock Protocol wiki!
 
-Here are some places to get started:
+Here are some resources to get started:
 
 ## About Unlock
 
