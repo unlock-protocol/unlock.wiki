@@ -17,6 +17,10 @@ From here on we will assume you have a working installation of Geth on your mach
 We're going to open 3 terminal windows (t1, t2, t3).
 
 #### t1
+
+This step consists in syncing an ethereum node with the ethereum network of choice. This can be long (up to days!). There are 2 ways to achieve this: locally (the ethereum node is running a local machine) or using an existing node.
+
+### Locally 
 In t1, we'll now start your geth client (the ethereum node client). CD into `./smart-contracts`.
 
 You will need to download the rinkeby genesis block:
@@ -31,6 +35,13 @@ Run this in t1 to start geth each time:
 It can be more convenient to create a simple bash script, such as `launchRinkeby.sh`, and put all your options/flags in there. Make it executable with `$ chmod a+x launchRinkeby.sh`, and then just run `./launchRinkeby.sh` in t1.
 
 Syncing may take a couple hours. We are considering running a node on an AWS hosted server, which would allow us to always have a fully sync'ed node.
+
+### Unlock Inc. hosted node
+
+For Unlock team members, [we deployed nodes](https://github.com/unlock-protocol/unlock/issues/744) on AWS connected to the networks (Rinkeby at time of writing) which lets user connect to them from their local machine. (the access to the rpc is password protected).
+
+**WARNING** this node is shared with anyone connected to it. This means that any unlocked account on it is available to anyone connected to it.
+
 
 #### t2
 In t2, we have a geth console running which lets us interface with the geth client running in t1.
