@@ -3,24 +3,24 @@ We currently use [ZeppelinOS](https://zeppelinos.org/) as the framework to deplo
 
 This document explains how to deploy the Unlock smart contract. We eventually plan on having automated deployments of upgrades to rinkeby while we believe deployments to mainnet should always be manually triggered.
 
-## Deployment (step-by-step):
+# Deployment (step-by-step):
 There are basically 2 stages to deploying  an upgradeable `Unlock.sol` via zOS.
 
 1. Set up the neccessary workspace (Geth, Geth console, extra terminal for running zos-cli commands).
 2. Run the zos-cli commands with the correct args.
 
-### Setup
+## Setup
 There are a few different ways to approach this part. 
 The first thing we need to do is to launch our ethereum client. There are a few options; I'm using [Geth](https://geth.ethereum.org/). If you don't have geth installed already, you'll need to go deal with that first. 
 
 From here on we will assume you have a working installation of Geth on your machine.
 We're going to open 3 terminal windows (t1, t2, t3).
 
-#### t1
+### t1 (syncing a node)
 
 This step consists in syncing an ethereum node with the ethereum network of choice. This can be long (up to days!). There are 2 ways to achieve this: locally (the ethereum node is running a local machine) or using an existing node.
 
-### Locally 
+#### Locally 
 In t1, we'll now start your geth client (the ethereum node client). CD into `./smart-contracts`.
 
 You will need to download the rinkeby genesis block:
@@ -36,14 +36,14 @@ It can be more convenient to create a simple bash script, such as `launchRinkeby
 
 Syncing may take a couple hours. We are considering running a node on an AWS hosted server, which would allow us to always have a fully sync'ed node.
 
-### Unlock Inc. hosted node
+#### Unlock Inc. hosted node
 
 For Unlock team members, [we deployed nodes](https://github.com/unlock-protocol/unlock/issues/744) on AWS connected to the networks (Rinkeby at time of writing) which lets user connect to them from their local machine. (the access to the rpc is password protected).
 
 **WARNING** this node is shared with anyone connected to it. This means that any unlocked account on it is available to anyone connected to it.
 
+### t2 attaching to node
 
-#### t2
 In t2, we have a geth console running which lets us interface with the geth client running in t1.
 
 Change directory to `./smart-contracts` and open a Geth console:
@@ -64,7 +64,7 @@ https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options
 
 Note: we can also use truffle to connect to the local node: `truffle console  --network rinkeby`. The benefit here is that we can directly interface with the deployed smart contract (this is possible in theory using geth but much harder). Generally though we should only consider the use of scripts.
 
-### First Deployment
+## First Deployment
 
 - You're going to need an ethereum address on Rinkeby with a balance of ether to pay for the transaction fee. This is going to become the Owner/Administrator of the `Proxy` contract; We'll call it `address1`.
 - You'll also need a second (**different**) ethereum address on Rinkeby. It does not need to have a balance > 0. This is going to become the Owner of the `Unlock` logic contract; We'll call it `address2`.
@@ -83,7 +83,7 @@ You will be prompted to enter your passphrase to unlock the account. It will sta
 
 Run `personal` and check the status of your account. It should now be unlocked.
 
-#### t3
+### t3
 
 We use t3 to issue zos transactions.
 In t3, run:
