@@ -88,19 +88,19 @@ Run `personal` and check the status of your account. It should now be unlocked.
 We use t3 to issue zos transactions.
 In t3, run:
 
-`zos add Unlock`
+`npm -- zos add Unlock`
 
 This adds the specified contract to the `zos.json` file. Next, run:
 
-`zos session --network rinkeby --from <address1_here> --expires 3600`
+`npm -- zos session --network rinkeby --from <address1_here> --expires 3600`
 
- Now, to deploy the logic contract to the blockchain on the network specified in the `zos session` command, run:
+Now, to deploy the logic contract to the blockchain on the network specified in the `zos session` command, run:
  
- `zos push`
- 
-  and finally, to deploy the Proxy contract, run:
+`npm -- zos push`
+
+and finally, to deploy the Proxy contract, run:
   
- ` zos create Unlock --init initialize --args <address2_here>`
+`npm -- zos create Unlock --init initialize --args <address2_here>`
  
 This will return the deployed proxy's address, which will stay the same on this network even after upgrades to the logic contract (`Unlock.sol`). Some new files have been created for you in `./smart-contracts`. There is a `.zos.session` file which you can delete, and a `zos.rinkeby.json` file which is important to keep. As well as these files, `build/contracts/Unlock.json` should have been modified to reflect the new address on the rinkeby network (network_ID '4')
 
@@ -111,8 +111,8 @@ If you're just using `--network development` instead of rinkeby, you'll get a ne
 Upgrading the Unlock contract after changes to the contract requires the same setup steps as deploying did above, so you'll need to start your geth client in t1 and attach a geth console to it in t2.
 In t3, run:
 
-`zos session --network rinkeby --from <address1_here> --expires 3600`
+`npm -- zos session --network rinkeby --from <address1_here> --expires 3600`
 
 using the same proxy admin address you deployed with in place of <address1_here>.
 
-Next, run `zos push`, followed by `zos update Unlock`. That's it!
+Next, run `npm -- zos push`, followed by `npm -- zos update Unlock`. That's it!
