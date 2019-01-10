@@ -5,7 +5,7 @@ This document explains how to deploy the Unlock smart contract. We eventually pl
 
 # Pre-deployment:
 The Truffle [documentation](https://truffleframework.com/docs/truffle/testing/testing-your-contracts) recommends running tests on a real testnet such a srinkeby at least once before deploying to the mainnet (Olympic) network.
-
+>"As a general workflow, we recommend you use Ganache or Truffle Develop during normal development and testing, and then run your tests once against go-ethereum or another official Ethereum client when you're gearing up to deploy to live or production networks."
 
 # Deployment (step-by-step):
 There are basically 2 stages to deploying  an upgradeable `Unlock.sol` via zOS.
