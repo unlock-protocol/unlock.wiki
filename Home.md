@@ -25,6 +25,6 @@ Here are some resources to get started:
 * [[Redux store]]
 * [[Smart Contracts Deployments and Upgrades]]
 
-### Design
+## Design
 * [[Unlock Product Design]]
 * Design Library & Resources — WIP
