@@ -3,6 +3,10 @@ We currently use [ZeppelinOS](https://zeppelinos.org/) as the framework to deplo
 
 This document explains how to deploy the Unlock smart contract. We eventually plan on having automated deployments of upgrades to rinkeby while we believe deployments to mainnet should always be manually triggered.
 
+# Pre-deployment:
+The Truffle [documentation](https://truffleframework.com/docs/truffle/testing/testing-your-contracts) recommends running tests on a real testnet such a srinkeby at least once before deploying to the mainnet (Olympic) network.
+
+
 # Deployment (step-by-step):
 There are basically 2 stages to deploying  an upgradeable `Unlock.sol` via zOS.
 
@@ -11,7 +15,9 @@ There are basically 2 stages to deploying  an upgradeable `Unlock.sol` via zOS.
 
 ## Setup
 There are a few different ways to approach this part. 
-The first thing we need to do is to launch our ethereum client. There are a few options; I'm using [Geth](https://geth.ethereum.org/). If you don't have geth installed already, you'll need to go deal with that first. 
+The first thing we need to do is to launch our ethereum client. There are a few options; I'm using [Geth](https://geth.ethereum.org/). If you don't have geth installed already, you'll need to go deal with that first.
+
+"As a general workflow, we recommend you use Ganache or Truffle Develop during normal development and testing, and then run your tests once against go-ethereum or another official Ethereum client when you're gearing up to deploy to live or production networks." 
 
 From here on we will assume you have a working installation of Geth on your machine.
 We're going to open 3 terminal windows (t1, t2, t3).
