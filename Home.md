@@ -6,6 +6,7 @@ Here are some resources to get started:
 
 * [[Introduction to Unlock]]
 * [[Frequently Asked Questions]]
+* [[Roadmap]]
 
 ## Contributing
 
@@ -13,8 +14,7 @@ Here are some resources to get started:
 * [Community Code of Conduct](https://github.com/unlock-protocol/unlock/blob/master/CODE_OF_CONDUCT.md)
 
 ## Development
-
-* [[Roadmap]]
+* [[How-we-work]]
 * [Project](https://github.com/unlock-protocol/unlock/projects)
 * [[Running Unlock in dev]]
 
