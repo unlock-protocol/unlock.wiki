@@ -1,4 +1,4 @@
-We are documenting our process to organize and prioritize our work using Github's tools.
+We are documenting our process to organize and prioritize our work using GitHub's tools.
 
 # Projects and Milestones
 
