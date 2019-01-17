@@ -12,12 +12,11 @@ Our first version of Unlock is for technical publishers who also control their t
 
 ## How does Unlock make money?
 
-As part of our roadmap, we plan on allowing users who do not know of crypto currencies or have a crypto wallet to pay us (Unlock Inc) with their credit card in order to perform the transaction on chain for them. In that context we will charge a convenience fee on top of the (crypto) price of the keys. This convenience fee will cover the gas price, the credit card transaction and a small margin for us.
+As part of our roadmap, we plan on allowing users who do not know of cryptocurrencies or have a crypto wallet to pay us (Unlock Inc) with their credit card in order to perform the transaction on chain for them. In that context we will charge a convenience fee on top of the (crypto) price of the keys. This convenience fee will cover the gas price, the credit card transaction and a small margin for us.
 
 ## Is Unlock "secure"?
 
-You should first be asking about the thread model :)
-Our goal is to optimize for convenience and remove as much friction as possible. We want to make it easy for most people to pay to access the content they care about. This means that yes, some users will find ways to abuse Unlock's paywall for example, by disabling javascript in their browsers, or by using incognito windows (on the metered paywalls...) etc. 
+Our goal is to optimize for convenience and remove as much friction as possible. We want to make it easy for most people to pay to access the content they care about. This means that yes, some users will find ways to abuse Unlock's paywall for example, by disabling JavaScript in their browsers, or by using incognito windows (on the metered paywalls...) etc. 
 
 We are working to provide lower level integrations which will make it harder to bypass limitations set by creators, but as always these will come at the expense of some usability for creators and consumers.
 
@@ -27,9 +26,9 @@ We strongly believe that, at this point, the biggest revenue loss for creators o
 
 Yes! Even though our earliest iterations are around paywalls for text, we are designing and building the protocol so that it can be applied to any kind of media (audio, video) or even software. This will require more integration points (not all content is just HTML in a web page), and we're happy to take suggestions and contributions!
 
-## Do I need crypto-currencies to access the content of my favorite sites with a Lock?
+## Do I need cryptocurrencies to access the content of my favorite sites with a Lock?
 
-Right now: yes. Eventually: no. Our roadmap is to start with the most "crypto-friendly" crowds because they know and understand some of the constraints that arise from using crypto-currencies... but it is our goal to make it trivial for anyone to use Unlock, whether they want, care or even know about crypto-currencies.
+Right now: yes. Eventually: no. Our roadmap is to start with the most "crypto-friendly" crowds because they know and understand some of the constraints that arise from using cryptocurrencies ... but it is our goal to make it trivial for anyone to use Unlock, whether they want, care or even know about cryptocurrencies.
 
 ## Do I need a crypto-wallet to access the content of my favorite sites with a Lock?
 
@@ -37,4 +36,4 @@ Right now: yes. Eventually: no. We plan on making it easy for people who do not 
 
 ## Does Unlock work on mobile devices?
 
-Yes... if you are using an ethereum enabled web browser such as Opera or Coinbase's Wallet.
+Yes - if you are using an Ethereum-enabled web browser such as Opera or Coinbase's Wallet.
