@@ -15,7 +15,7 @@ Here are some resources to get started:
 ## Development
 
 * [[Roadmap]]
-* [Project milestones](https://github.com/unlock-protocol/unlock/projects)
+* [Project](https://github.com/unlock-protocol/unlock/projects)
 * [[Running Unlock in dev]]
 
 ### Development principles
