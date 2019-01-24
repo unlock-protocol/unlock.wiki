@@ -14,13 +14,19 @@ Our first version of Unlock is for technical publishers who also control their t
 
 As part of our roadmap, we plan on allowing users who do not know of cryptocurrencies or have a crypto wallet to pay us (Unlock Inc) with their credit card in order to perform the transaction on chain for them. In that context we will charge a convenience fee on top of the (crypto) price of the keys. This convenience fee will cover the gas price, the credit card transaction and a small margin for us.
 
-## Is Unlock "secure"?
+## Can users bypass the paywall?
 
 Our goal is to optimize for convenience and remove as much friction as possible. We want to make it easy for most people to pay to access the content they care about. This means that yes, some users will find ways to abuse Unlock's paywall for example, by disabling JavaScript in their browsers, or by using incognito windows (on the metered paywalls...) etc. 
 
 We are working to provide lower level integrations which will make it harder to bypass limitations set by creators, but as always these will come at the expense of some usability for creators and consumers.
 
 We strongly believe that, at this point, the biggest revenue loss for creators online is not because of fraud, but because of inconvenience.
+
+## Are the smart contract audited?
+
+No. We will hire an independent team to perform an audit of our smart contracts, but we have decided that it was too early for this. We decided to take a very incremental approach to implementing the full protocol and we believe that there will be a lot of changes which would make an audit irrelevant at this point.
+
+We strongly advise lock owners to frequently withdraw funds on their locks. Funds are safer when "owned" by an address than by a contract, even if audited. We will also make what it takes in case of fraud to help recover lost revenue until we get an audit for the contracts.
 
 ## Can Unlock be used for more than text?
 
