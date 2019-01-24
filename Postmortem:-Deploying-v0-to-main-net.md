@@ -106,7 +106,6 @@ Creating proxy to logic contract 0x51783f6117d36c3c782cf2d0b33bd5bc6b9470c7 and 
 Instance created at 0x3d5409cce1d45233de1d4ebdee74b8e004abdd13
 Updated zos.mainnet.json
 ```
-```
 
 
 
