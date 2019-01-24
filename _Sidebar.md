@@ -13,6 +13,7 @@
   * [[How-we-work]]
   * [Project milestones](https://github.com/unlock-protocol/unlock/projects)
   * [[Running Unlock in dev]]
+  * [[Running tests]]
 
 * Development principles
   * [[Blockchain Details]]
