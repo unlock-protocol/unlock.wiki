@@ -81,6 +81,7 @@ $ npm run -- zos session --network mainnet --from 0x33ab07dF7f09e793dDD1E9A25b07
 
 Using network mainnet, sender address 0x33ab07dF7f09e793dDD1E9A25b079989a557119A by default.
 ```
+```
 $ npm run -- zos push
 
 > lock@1.0.0 zos /Users/julien/repos/unlock/smart-contracts
