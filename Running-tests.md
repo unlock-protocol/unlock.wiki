@@ -6,4 +6,4 @@ Additionally, we provide integration tests which are run against a "complete" st
 
 We use travis to run automated tests on every pull requests (and more). The process is highlighted in our [travis.yaml](https://github.com/unlock-protocol/unlock/blob/master/.travis.yml) file. On each run, we first build docker images which are then used to run tests. All tests are run on every push.
 
-We also use linting to ensure consistency in the style guides.
+We also use eslint and prettier to ensure compliance with style guides and uniformity of code formatting.
