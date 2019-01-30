@@ -15,7 +15,7 @@ Here are some resources to get started:
 
 ## Development
 * [[How we work]]
-* [Project](https://github.com/unlock-protocol/unlock/projects)
+* [Projects](https://github.com/unlock-protocol/unlock/projects)
 * [[Running Unlock in dev]]
 * [[Running tests]]
 
