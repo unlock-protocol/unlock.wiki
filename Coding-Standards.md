@@ -12,7 +12,7 @@ A linter can enforce superficial syntax conventions, but isn't enough to enforce
 
 *
  
-### Redux Conventions
+### Redux and Middleware Conventions
 
 *
 
