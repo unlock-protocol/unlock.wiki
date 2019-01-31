@@ -14,6 +14,7 @@
   * [Project milestones](https://github.com/unlock-protocol/unlock/projects)
   * [[Running Unlock in dev]]
   * [[Running tests]]
+  * [Integration Test Thinking](https://github.com/unlock-protocol/unlock/wiki/Integration-Test-Thinking)
 
 * Development principles
   * [[Blockchain Details]]
