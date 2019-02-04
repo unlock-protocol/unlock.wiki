@@ -5,6 +5,7 @@ Here are some resources to get started:
 ## About Unlock
 
 * [[Introduction to Unlock]]
+* [Demo Video](https://www.youtube.com/watch?v=B1OVnU2Rw8A)
 * [[Frequently Asked Questions]]
 * [[Roadmap]]
 
