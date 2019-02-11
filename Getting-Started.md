@@ -71,7 +71,7 @@ pull request from that branch.
 First off, thank you! We recognize the effort it takes to contribute code, and value both your code and your time.
 
 When you are ready to contribute code, please ensure that it is a direct implementation of a solution to a problem
-mentioned in an [existing issue on our issue tracker](https://github.com/unlock-protocol/unlock/issues?q=is%3Aissue+is%3Aopen+label%3Abug). If you wish to tackle an issue, please ask by commenting on the issue, we will get back to you very quickly. Note: almost every issue is assigned a developer. These people are the caretakers of the issue, and not necessarily actively working on solving it. If you see an issue you'd like to work on, please comment to ask if you can contribute even if someone is already assigned to it!
+mentioned in an [existing issue on our issue tracker](https://github.com/unlock-protocol/unlock/issues?q=is%3Aissue+is%3Aopen+label%3Abug). If you wish to tackle an issue, please ask by commenting on the issue. We will get back to you very quickly. Note: almost every issue is assigned a developer. These people are the caretakers of the issue, and not necessarily actively working on solving it. If you see an issue you'd like to work on, please comment to ask if you can contribute even if someone is already assigned to it!
 
 When you are ready to contribute to the codebase, then you will need to create a [pull request](https://help.github.com/articles/about-pull-requests/) from a local [fork](https://help.github.com/articles/fork-a-repo/)
 of the [Unlock Protocol git repository](https://github.com/unlock-protocol/unlock). We strongly recommend that you
