@@ -33,9 +33,9 @@ Creators can create locks and ask to be paid using an ERC20 stable coin. Users c
 
 ## User
 
-Creators are publishers who need to easily sell access to their content, which could be via paywall, mailing list, or one-off purchase. They need a low-friction way to convert and sell to as many consumers as possible.
+Creators are publishers who need to easily sell access to their content, which could be via paywall, mailing list, or one-off purchase. They need a low-friction way to convert and sell to as many consumers as possible. Content can also be monetized via a patronage model.
 
-Consumers are affluent users who want to buy quality content on the web as easily as possible.
+Consumers are affluent users who want to buy quality content on the web as easily as possible. In the patronage model, they wish to provide access for others or for the public good.
 
 ## Product
 
