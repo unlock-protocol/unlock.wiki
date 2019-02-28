@@ -7,9 +7,9 @@ Feedback is an important part of any high-functioning team. The goal is to raise
 * **Never argue with feedback**. Assuming it wasn't over the net, it is the truth of the person giving it.
 * **Say thank you**. It's a gift.
 
-## Ben's Post-it feedback method
+## "Touchy-feely" feedback method
 
-This is taught in business schools around the country, but particularly at Stanford GSB. I picked it up at Matter.
+This is taught in business schools around the country, and in accelerators like Matter.
 
 * Put 30 minutes on the clock.
 * Each person fills out twelve Post-It notes in silence.
