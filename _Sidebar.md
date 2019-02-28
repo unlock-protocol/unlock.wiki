@@ -10,7 +10,7 @@
   * [Community Code of Conduct](https://github.com/unlock-protocol/unlock/blob/master/CODE_OF_CONDUCT.md)
 
 * Development
-  * [[How-we-work]]
+  * [[How we work]]
   * [Project milestones](https://github.com/unlock-protocol/unlock/projects)
   * [[Running Unlock in dev]]
   * [[Running tests]]
