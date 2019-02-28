@@ -5,8 +5,8 @@ This page is intended to capture two kinds of "norms" - ways we behave in certai
 
 ## Organizational norms
 
-* [Giving feedback]
+* [[Giving feedback]]
 
 ## Technical
 
-* [Descriptive messages]
+* [[Descriptive messages]]
