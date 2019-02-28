@@ -2,7 +2,7 @@ Feedback is an important part of any high-functioning team. The goal is to raise
 
 ## Ground rules for feedback
 
-* **Feedback is a gift but not a demand for change**. The person giving feedback is giving you a gift that will allow you to hopefully grow. However, what you do with feedback is your responsibility. You need to decide how to act on it.
+* **Feedback is a gift but not a demand for change**. The person giving feedback is giving you a gift that will allow you to hopefully grow. However, what you do with feedback is your responsibility. You need to decide how to act on it. Likewise, if you are giving feedback, you can't determine how the recipient will act on it.
 * **Never go over the net.** Don't assume a motivation for someone's actions: you can't possibly know what's in their head. Instead, give feedback in terms of "when you did X, it made me feel Y". It's sometimes okay to say "the story I'm telling myself is that ..." to couch your assumptions, but always understand that *they are your assumptions* and not necessarily grounded in reality.
 * **Never argue with feedback**. Assuming it wasn't over the net, it is the truth of the person giving it.
 * **Say thank you**. It's a gift.
