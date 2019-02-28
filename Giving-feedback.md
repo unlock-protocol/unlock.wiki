@@ -13,12 +13,12 @@ This is taught in business schools around the country, but particularly at Stanf
 
 * Put 30 minutes on the clock.
 * Each person fills out twelve Post-It notes in silence.
- * Three Post-its for what you think you've done well since the last feedback session. ("I like ..")
- * Two Post-its for what you think you could do better. ("I wish ..")
- * One Post-it that says how you're feeling overall.
- * Three Post-its for what you think the _other_ person has done well. ("I like ..")
- * Two for what you think they could have done better. ("I wish ..")
- * One for how you feel about your working relationship with this person over this time.
+  * Three Post-its for what you think you've done well since the last feedback session. ("I like ..")
+  * Two Post-its for what you think you could do better. ("I wish ..")
+  * One Post-it that says how you're feeling overall.
+  * Three Post-its for what you think the _other_ person has done well. ("I like ..")
+  * Two for what you think they could have done better. ("I wish ..")
+  * One for how you feel about your working relationship with this person over this time.
 * One person lays out and discusses the six Post-its they've written for themselves.
 * The other person lays out the six they've written for the first person.
 * The first person says thank you (but nothing else).
