@@ -25,7 +25,7 @@ This is taught in business schools around the country, and in accelerators like 
 * Now swap: the second person lays out the Post-its they've written for themselves.
 * The first lays out the six they've written for the second person.
 * The second person says thank you.
-* Now either person can ask questions (but not argue with the feedback).
+* Now either person can ask questions or discuss to clarify (but must acknowledge the feedback rather than argue with it).
 
 ## Also read
 
