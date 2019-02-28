@@ -2,7 +2,7 @@
 
 Here are some resources to get started:
 
-## About Unlock
+## About Unlock Protocol
 
 * [[Introduction to Unlock]]
 * [Demo Video](https://www.youtube.com/watch?v=B1OVnU2Rw8A)
@@ -31,3 +31,7 @@ Here are some resources to get started:
 ## Design
 * [[Unlock Product Design]]
 * Design Library & Resources — WIP
+
+** Unlock team
+
+* [[Norms and Conventions]]
