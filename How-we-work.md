@@ -2,11 +2,13 @@ We are documenting our process to organize and prioritize our work using GitHub'
 
 # Projects and Milestones
 
-Work is organized into [projects](https://github.com/unlock-protocol/unlock/projects) (sometimes called [**epics**](https://en.wikipedia.org/wiki/User_story#Relationship_and_Usage_of_User_Stories_to_Epics,_Themes,_Initiatives)). These are large sets of related work. For example, [our paywall app is a project](https://github.com/unlock-protocol/unlock/projects/6).
+Our code is organized into [projects](https://github.com/unlock-protocol/unlock/projects) which are roughly mapped by directories inside our monorepo.
+Projects do not have end dates but they have [milestones](https://github.com/unlock-protocol/unlock/milestones), which are ways to determine progress on our goals. The milestones are units (and sub-units) of our [roadmap](https://github.com/unlock-protocol/unlock/wiki/Roadmap).  For example, [version 1 is a milestone](https://github.com/unlock-protocol/unlock/milestone/2).
 
-Projects do not have end dates but they have [milestones](https://github.com/unlock-protocol/unlock/milestones), which are ways to determine progress on our goals. The milestones are units (and sub-units) of our [roadmap](https://github.com/unlock-protocol/unlock/wiki/Roadmap). For example, [version 1 is a milestone](https://github.com/unlock-protocol/unlock/milestone/2).
+We use 2 weeks sprints to work on "Epics". A Epic is a group of related tasks, such as "User Accounts" or "Integration Tests". The Epics are defined based on user stories for the milestone.
+A cycle is a set of 3 2 weeks sprints. The first 2 sprints are dedicated to implementing features toward a release, while the 3rd sprint is dedicated to backlogs and scheduling (post mortem for the cycle and planification of the next cycle).
 
-In turn, projects contain [issues](https://github.com/unlock-protocol/unlock/issues). These are atomic units of work that need to be completed, and may be bugs or new features (or subsets of new features).
+The epics are made of [issues](https://github.com/unlock-protocol/unlock/issues). These are atomic units of work that need to be completed, and may be bugs or new features (or subsets of new features).
 
 # Labels and Priorities
 
@@ -30,12 +32,13 @@ Each code change is submitted as a pull request (see [contributions](https://git
 # The Road to Production
 
 Once reviewed and approved, the change is merged into our master branch and immediately deployed to our staging environment (smart contracts changes currently need to be manually deployed to rinkeby). Each commit in the `master` branch should be expected to be deployed in production and should hence be "production-grade". 
+Some of our projects are actually currently deployed to production with every merge in master (this is the case for locksmith for example).
 
-We automate deployments to production using tag releases inside git. This is currently manual and we expect to release code that has been "staging" for at least a couple of days. However, in some rare cases we may have to deploy code to production which has just been added to master. This is mostly the case for fixes.
+We currently [automate](https://github.com/unlock-protocol/unlock/blob/master/.circleci/config.yml#L272) the deployments to production on Tuesday at 4:30pm ET. The deployed code is based on the latest commit sent 4 days prior (Friday at 4:30PM). 
 
-Deployments for Fixes:
+If needed, we can also deploy specific versions using [CircleCI's API](https://circleci.com/docs/2.0/build-processing/). TK
+
+Deployments for fixes:
 * Fix for a p-0 bug: deployed ASAP, including all previously commits
 * Fix for p-1 bug: deployed in the next business day, including all previously commits
 * Fix for p-2 and p3: deployed as part of our "regular" deployment schedule.
-
-For extreme cases, we may have to `reset` the master branch to an earlier commit but this should be considered as a last resort approach.
