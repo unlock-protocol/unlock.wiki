@@ -55,11 +55,11 @@ Locksmith and Wedlocks do not currently have a staging environment and every mer
 
 ## The smart contracts (blockchain)
 
-Smart contracts are on a slow release cycle. We set a goal to deploy them once per cycle (6 weeks). Since each version may introduce breaking tests, their deployment process is slightly more complicated. Once a "stable" version has been reached (key features fully implemented and usable), we publish the ABI has an npm module. For example, [here is our v0 ABI](https://www.npmjs.com/package/unlock-abi-0). Note: we publish a **new** npm module everytime, we do not update the past one because the web application needs to be able to run against multiple ABI at the same time.
+Smart contracts are on a slow release cycle. We set a goal to deploy them once per cycle (6 weeks). Since each version may introduce breaking tests, their deployment process is slightly more complicated. Once a "stable" version has been reached (key features fully implemented and usable), we publish the ABI as an npm module. For example, [here is our v0 ABI](https://www.npmjs.com/package/unlock-abi-0). Note: we publish a **new** npm module everytime, we do not update the past one because the web application needs to be able to run against multiple ABI at the same time.
 
 The next step is to add this new ABI npm package to all of the other (web and server if applicable) apps and ensure that they all run with *both* the old ABI and the new ABI (the smart contract including versioning to make feature detection easier if needed). Fixes are made to the applications if required. 
 
 Once all apps are compatible with the new and old ABIs, they are deployed. We then proceed to updating the rinkeby deployed smart contracts for the staging environment. At that point, we should run an acceptance test suite (TBD).
 If everything works as expected, we can safely upgrade the main net smart contracts.
 
-Once everything has been upgraded, we can start removing support to the old ABI from the multiple applications.
+Once everything has been upgraded, we can start removing support for the old ABI from the multiple applications.
