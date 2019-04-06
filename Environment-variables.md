@@ -11,3 +11,5 @@ For example, the unlock-app needs the `PAYWALL_URL` to be set in order to run:
 
 In CI, we use the environment set by our continuous integration tool. The script which run directly in the CI environment have access to these variables and can use them. The script which are running inside docker are selectively passing these environment variables to the running docker containers. See `tests.sh` or `deploy.sh` for details on how this works.
 Finally, some scripts can override the environment variables with custom values such as in `integration-tests.sh`.
+
+We should not set environment variables in any other place.
