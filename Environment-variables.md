@@ -1,5 +1,7 @@
 Each application uses environment variables for configuration.
 
+We want to be able to conveniently run application in development without requiring the developer to set environment variables manually, while still ensuring that we do not run the application in staging or production with the wrong variables.
+
 Each application can "hard code" the default "dev" version of these environment variables, but for other environments, the application should run be getting them from the environment itself.
 
 For example, the unlock-app needs the `PAYWALL_URL` to be set in order to run:
