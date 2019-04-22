@@ -24,7 +24,7 @@ We strongly believe that, at this point, the biggest revenue loss for creators o
 
 ## What is Optimistic Unlocking?
 
-When you purchase a lock and you see a Confirming Purchase notification we're using Optimistic Unlocking to confirm your purchase. Usually a transaction need to be confirmed on the Ethereum Blockchain before it is validated – this can take a few minutes, depending on how busy the network is. What Optimistic Unlocking does is give you access while the transactions is confirmed rather than after. We do this to create a faster purchase and more seamless user experience. Read more about it in our release blog post.
+When you purchase a lock and you see a Confirming Purchase notification we're using Optimistic Unlocking to confirm your purchase. Usually a transaction need to be confirmed on the Ethereum Blockchain before it is validated – this can take a few minutes, depending on how busy the network is. What Optimistic Unlocking does is give you access while the transactions is confirmed rather than after. We do this to create a faster purchase and more seamless user experience. Read more about it in our release [blog post](https://medium.com/unlock-protocol/optimistic-unlocking-a539d08bf756).
 
 ## Are the smart contract audited?
 
