@@ -17,7 +17,6 @@
   * [Integration Test Thinking](https://github.com/unlock-protocol/unlock/wiki/Integration-Test-Thinking)
 
 * Development principles
-  * [[Blockchain Details]]
   * [[Front end principles]]
   * [[Redux store]]
   * [[Smart Contracts Deployments and Upgrades]]
