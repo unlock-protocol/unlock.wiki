@@ -23,7 +23,6 @@ Here are some resources to get started:
 
 ### Development principles
 
-* [[Blockchain Details]]
 * [[Front end principles]]
 * [[Redux store]]
 * [[Smart Contracts Deployments and Upgrades]]
