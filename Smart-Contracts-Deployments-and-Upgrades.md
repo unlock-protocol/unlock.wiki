@@ -1,3 +1,8 @@
+
+---
+Note : some content in this document has been superseeded by the content in this one: https://github.com/unlock-protocol/unlock/wiki/Releasing-a-new-version-of-the-contracts
+---
+
 The Unlock smart contract is upgradable (Locks are not).
 We currently use [ZeppelinOS](https://zeppelinos.org/) as the framework to deploy and manage the Unlock smart contract.
 
