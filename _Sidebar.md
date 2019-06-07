@@ -19,5 +19,5 @@
 * Development principles
   * [[Front end principles]]
   * [[Redux store]]
-  * [[Smart Contracts Deployments and Upgrades]]
+  * [[Releasing a new version of the contracts]]
  
