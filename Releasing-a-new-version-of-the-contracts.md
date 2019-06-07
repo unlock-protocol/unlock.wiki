@@ -51,9 +51,7 @@ We also used a Gnosis MultiSig wallet to own the Unlock contract as well as cont
 
 17. Build the contracts thru Zos (zos insists on compiling the contracts itself apparently): `npm run zos -- add Unlock`
 
-18. Push/deploy the new version of the contract (the account sending the transaction does not matter). This can be achieved by using the following command (replace the `from` address)
-
-19. Set-up the wallet: set an `RINKEBY_PROVIDER_URL` or `MAINNET_PROVIDER_URL` environment variable and create a file (`mnemonic.rinkeby` or `mnemonic.mainnet`) which includes the following (check the `truffle-config.js` file for details). 
+18. Set-up the wallet: set an `RINKEBY_PROVIDER_URL` or `MAINNET_PROVIDER_URL` environment variable and create a file (`mnemonic.rinkeby` or `mnemonic.mainnet`) which includes the following (check the `truffle-config.js` file for details). 
 
 ```
 module.exports = {
