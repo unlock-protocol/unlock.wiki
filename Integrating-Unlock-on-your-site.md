@@ -1,7 +1,13 @@
-Unlock, at its core, is a protocol which can be used to lock access to content (text, audio, video...), features (restricting capabilities), status (badges, memberships ...) or physical spaces (tickets, ...). 
+We describe Unlock as a way to sell membership, but at it's core, Unlock is an open protocol which can be used to lock access to content, features, status, or physical spaces.
+
+* Content could include text, audio, video, or downloadable files.
+* Unlock can be used to restrict access to features of a software application or service, or to selectively activate advanced functionality.
+* Status could include badges and memberships.
+* Finally, physical spaces might include ticketing or dynamic door locks.
+ 
 In order to limit access, creators create one (or more) **lock**. In order to gain access consumers send a payment to the lock and receive a **key**.
 
-Unlock Inc. provides several applications which implement the core protocol. One of them, called the "paywall" is a web based application whose purpose is to provide an easy front end integration. It can of course be used to build an actual paywall, but also limit the ability to leave comments, or even to show only the list of supporters for a given open source project.
+Unlock Inc (the company behind the protocol) provides several applications which implement the core protocol. One of them, called the "paywall", is a web-based application whose purpose is to provide an easy front-end integration. It can be used to build an actual paywall - i.e., to restrict access to content - but it can also limit the ability to leave comments, or even to show only the list of supporters for a given open source project.
 
 [Our blog](https://unlock-protocol.com/blog/) showcases a good example of what can be achieved:
 * The bottom bar shows the status (lock or unlocked) 
