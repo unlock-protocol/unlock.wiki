@@ -3,12 +3,18 @@ In order to limit access, creators create one (or more) **lock**. In order to ga
 
 Unlock Inc. provides several applications which implement the core protocol. One of them, called the "paywall" is a web based application whose purpose is to provide an easy front end integration. It can of course be used to build an actual paywall, but also limit the ability to leave comments, or even to show only the list of supporters for a given open source project.
 
+[Our blog](https://unlock-protocol.com/blog/) showcases a good example of what can be achieved:
+* The bottom bar shows the status (lock or unlocked) 
+* On each post, comments are only available to members (see [this one for example](https://unlock-protocol.com/blog/mission-vision/))
+* Some posts have content that is locked and only available to members, [like this one](https://unlock-protocol.com/blog/non-fungible-tokens-betaworks/).
+
 This document shows how to integrate our "paywall" application on your existing web application. 
 
 # Creating a lock
 
 The lock is a smart contract on the Ethereum blockchain. This provides them with unmediated control over who can access their creations, and how much they want to charge for this. 
 Unlock Inc. provides a simple dashboard to create a lock at https://unlock-protocol.com/ [note: this currently requires an ethereum wallet. Please get in touch if you need help!]
+
 When creating a lock, the creator can select the following attributes:
 * The name of the lock (easier to identify it than its ethereum address!)
 * The duration of each key (how long they are valid for)
@@ -19,7 +25,7 @@ Once deployed the lock has its own address and is fully owned by the creator (no
 
 # Installing the lock on a web page
 
-The first part of this requires embedding a script on the web page where the lock should be installed. You need to achieve this in the ​<head> section of the HTML body. The script to be loaded is located at the following address: 
+The first part of this requires embedding a script on the web page where the lock should be installed. You need to achieve this in the `​<head>` section of the HTML body. The script to be loaded is located at the following address: 
 `https://paywall.unlock-protocol.com/static/unlock.1.0.min.js`
 
 There are several ways to load that script in a non-blocking way. We recommend using the following approach:
@@ -28,7 +34,7 @@ There are several ways to load that script in a non-blocking way. We recommend u
 <script> (function(d, s) {
 var js = d.createElement(s),
 sc = d.getElementsByTagName(s)[0];
-js.src="https://paywall.unlock-protocol.com/unlock.1.0.min.js";
+js.src="https://paywall.unlock-protocol.com/static/unlock.1.0.min.js";
 sc.parentNode.insertBefore(js, sc); }(document, "script"));
 </script>
 ```
@@ -39,23 +45,28 @@ We are using very strict caching (including a service worker) to make sure this 
 
 The following snippet should also be put in the ​<head>​ section of the HTML document and will let you configure the behavior of the paywall.
 
-The `​unlockProtocolConfig​` is an object which includes the locks indexed by their addresses on the Ethereum chain. Each lock is an object which can have an optional name (string). [Other configuration options may be added at a later point]
+The `​unlockProtocolConfig​` is a global object which includes the locks indexed by their addresses on the Ethereum chain. Each lock is an object which can have an optional name (string). [Other configuration options may be added at a later point]
 
 There is also an optional `​icon​` which will be shown on the modal and `​callToAction`​ object with a ​default​ value set to the string of text shown on the checkout modal.
 
 ```
-var unlockProtocolConfig = { locks: {
-'0xabc': {
-name: 'One Week',
-}, '0xdef': {
-name: 'One Month', },
-'0xghi': {
-name: 'One Year',
-}, },
-icon: 'https://...', callToAction: {
-default:
-'This content is locked. Pay with cryptocurrency to access it!',
-}, }
+var unlockProtocolConfig = { 
+  locks: {
+    '0xabc': {
+      name: 'One Week'
+    }, 
+    '0xdef': {
+      name: 'One Month' 
+    },
+    '0xghi': {
+      name: 'One Year'
+    },
+  },
+  icon: 'https://...', 
+  callToAction: {
+    default: 'This content is locked. Pay with cryptocurrency to access it!'
+  }
+}
 ```
 
 # Handling the events
@@ -68,14 +79,13 @@ Here is an example:
 
 ```
 window.addEventListener('unlockProtocol', function(e) {
-var state = e.data
-// the state is a string whose value can either be 'unlocked' or
-'locked'...
-// If state is 'unlocked': implement code here which will be
-triggered when the current visitor has a valid lock key  
-// If state is 'locked': implement code here which will be
-triggered when the current visitor does not have a valid lock key
-} })
+  var state = e.detail
+  // the state is a string whose value can either be 'unlocked' or 'locked'...
+  // If state is 'unlocked': implement code here which will be triggered when 
+  // the current visitor has a valid lock key  
+  // If state is 'locked': implement code here which will be
+  // triggered when the current visitor does not have a valid lock key
+})
 ```
 
 Note: the callback can be invoked several times. For example, a visitor might purchase a key while they are on the page, going from the `unlocked` to the `locked` state. Similarly, the key that the visitor owns may expire during a visit which would result in the state going from `unlocked` to `locked`.
