@@ -12,7 +12,7 @@ This document shows how to integrate our "paywall" application on your existing 
 
 # Creating a lock
 
-The lock is a smart contract on the Ethereum blockchain. This provides them with unmediated control over who can access their creations, and how much they want to charge for this. 
+Locks are smart contracts on the Ethereum blockchain. This provides creators with unmediated control over who can access their creations, and how much they want to charge for this. 
 Unlock Inc. provides a simple dashboard to create a lock at https://unlock-protocol.com/ [note: this currently requires an ethereum wallet. Please get in touch if you need help!]
 
 When creating a lock, the creator can select the following attributes:
