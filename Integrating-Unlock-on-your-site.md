@@ -16,7 +16,15 @@ Unlock Inc (the company behind the protocol) provides several applications which
 
 This document shows how to integrate our "paywall" application on your existing web application. 
 
-# Creating a lock
+Integration Consists of Five Steps
+
+1. [Creating a Lock](#creating-a-lock)
+2. [Installing the Lock on a web page](#installing-the-lock-on-a-web-page)
+3. [Configuring the Lock](#configuring-the-lock)
+4. [Handling Events](#handling-the-events)
+5. [Initiating Checkout](#checkout)
+
+# Creating a Lock
 
 Locks are smart contracts on the Ethereum blockchain. This provides creators with unmediated control over who can access their creations, and how much they want to charge for this. 
 Unlock Inc. provides a simple dashboard to create a lock at https://unlock-protocol.com/ [note: this currently requires an ethereum wallet. Please get in touch if you need help!]
@@ -29,7 +37,7 @@ When creating a lock, the creator can select the following attributes:
 
 Once deployed the lock has its own address and is fully owned by the creator (no-one, including Unlock Inc. can change or remove it).
 
-# Installing the lock on a web page
+# Installing the Lock on a web page
 
 The first part of this requires embedding a script on the web page where the lock should be installed. You need to achieve this in the `​<head>` section of the HTML body. The script to be loaded is located at the following address: 
 `https://paywall.unlock-protocol.com/static/unlock.1.0.min.js`
@@ -47,7 +55,7 @@ sc.parentNode.insertBefore(js, sc); }(document, "script"));
 
 We are using very strict caching (including a service worker) to make sure this script is loaded instantly.
 
-# Configuring the lock
+# Configuring the Lock
 
 The following snippet should also be put in the ​<head>​ section of the HTML document and will let you configure the behavior of the paywall.
 
@@ -75,7 +83,7 @@ var unlockProtocolConfig = {
 }
 ```
 
-# Handling the events
+# Handling Events
 
 Once loaded the unlock script will trigger events on the page’s ​`window`​ object. These events will indicate to the page whether the current visitor owns a key to any of the lock (the state should be `​unlocked`​ or if they do not, and the state should be `​locked​`).
 
@@ -96,7 +104,7 @@ window.addEventListener('unlockProtocol', function(e) {
 
 Note: the callback can be invoked several times. For example, a visitor might purchase a key while they are on the page, going from the `unlocked` to the `locked` state. Similarly, the key that the visitor owns may expire during a visit which would result in the state going from `unlocked` to `locked`.
 
-# Checkout
+# Initiating Checkout
 
 In order to purchase keys, Unlock provides a modal which lets the user pick the lock of their choice (based on the configuration above). The modal can be loaded by invoking the following:
 
