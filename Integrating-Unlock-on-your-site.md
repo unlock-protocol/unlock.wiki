@@ -21,8 +21,8 @@ Integration Consists of Five Steps
 1. [Creating a Lock](#creating-a-lock)
 2. [Installing the Lock on a web page](#installing-the-lock-on-a-web-page)
 3. [Configuring the Lock](#configuring-the-lock)
-4. [Handling Events](#handling-the-events)
-5. [Initiating Checkout](#checkout)
+4. [Handling Events](#handling-events)
+5. [Initiating Checkout](##initiating-checkout)
 
 # Creating a Lock
 
