@@ -68,7 +68,7 @@ var unlockProtocolConfig = {
       name: 'One Year'
     },
   },
-  icon: 'https://...', 
+  icon: 'https://staging-app.unlock-protocol.com/static/images/svg/default.svg', 
   callToAction: {
     default: 'This content is locked. Pay with cryptocurrency to access it!'
   }
