@@ -1,4 +1,4 @@
-We describe Unlock as a way to sell membership, but at it's core, Unlock is an open protocol which can be used to lock access to content, features, status, or physical spaces.
+We describe [Unlock](https://unlock-protocol.com/) as a way to sell membership, but at it's core, Unlock is an open protocol which can be used to lock access to content, features, status, or physical spaces...
 
 * Content could include text, audio, video, or downloadable files.
 * Unlock can be used to restrict access to features of a software application or service, or to selectively activate advanced functionality.
@@ -7,14 +7,14 @@ We describe Unlock as a way to sell membership, but at it's core, Unlock is an o
  
 In order to limit access, creators create one (or more) **lock**. In order to gain access consumers send a payment to the lock and receive a **key**.
 
-Unlock Inc (the company behind the protocol) provides several applications which implement the core protocol. One of them, called the "paywall", is a web-based application whose purpose is to provide an easy front-end integration. It can be used to build an actual paywall - i.e., to restrict access to content - but it can also limit the ability to leave comments, or even to show only the list of supporters for a given open source project.
+Unlock Inc (the company behind the protocol) provides several applications which implement the core protocol. One of them, called the "paywall" (and hosted at https://paywall.unlock-protocol.com/), is a web-based application whose purpose is to provide an easy front-end integration. It can be used to build an actual paywall - i.e., to restrict access to content - but it can also limit the ability to leave comments, or even to show only the list of supporters for a given open source project...
 
 [Our blog](https://unlock-protocol.com/blog/) showcases a good example of what can be achieved:
 * The bottom bar shows the status (lock or unlocked) 
 * On each post, comments are only available to members (see [this one for example](https://unlock-protocol.com/blog/mission-vision/))
 * Some posts have content that is locked and only available to members, [like this one](https://unlock-protocol.com/blog/non-fungible-tokens-betaworks/).
 
-This document shows how to integrate our "paywall" application on your existing web application. 
+This document shows how to integrate our "paywall" application on your web application. 
 
 Integration Consists of Five Steps
 
@@ -27,15 +27,15 @@ Integration Consists of Five Steps
 # Creating a Lock
 
 Locks are smart contracts on the Ethereum blockchain. This provides creators with unmediated control over who can access their creations, and how much they want to charge for this. 
-Unlock Inc. provides a simple dashboard to create a lock at https://unlock-protocol.com/ [note: this currently requires an ethereum wallet. Please get in touch if you need help!]
+Unlock Inc. provides a simple dashboard to create a lock at https://unlock-protocol.com/ [note: this currently requires an Ethereum wallet. Please get in touch if you need help. We can even create the lock for you and transfer its ownership to you so that you don't even need Ether to do it]
 
 When creating a lock, the creator can select the following attributes:
-* The name of the lock (easier to identify it than its ethereum address!)
+* The name of the lock (easier to identify it than its ethereum address)
 * The duration of each key (how long they are valid for)
 * The price consumers need to pay to get a key
 * How many keys at most can be sold
 
-Once deployed the lock has its own address and is fully owned by the creator (no-one, including Unlock Inc. can change or remove it).
+Once deployed the lock has its own address and is fully owned by the creator (no-one, including Unlock Inc. can change or remove it). Locks can also be transferred to a different owner after they've been created.
 
 # Installing the Lock on a web page
 
@@ -57,7 +57,7 @@ We are using very strict caching (including a service worker) to make sure this 
 
 # Configuring the Lock
 
-The following snippet should also be put in the ​<head>​ section of the HTML document and will let you configure the behavior of the paywall.
+The following snippet should also be put in the ​`<head>`​ section of the HTML document and will let you configure the behavior of the paywall.
 
 The `​unlockProtocolConfig​` is a global object which includes the locks indexed by their addresses on the Ethereum chain. Each lock is an object which can have an optional name (string). [Other configuration options may be added at a later point]
 
@@ -66,7 +66,7 @@ There is also an optional `​icon​` which will be shown on the modal and `​
 ```
 var unlockProtocolConfig = { 
   locks: {
-    '0xabc': {
+    '0xabc': { // 0xabc is the address of a lock.
       name: 'One Week'
     }, 
     '0xdef': {
@@ -74,7 +74,7 @@ var unlockProtocolConfig = {
     },
     '0xghi': {
       name: 'One Year'
-    },
+    } // you can add as many locks as you want.
   },
   icon: 'https://staging-app.unlock-protocol.com/static/images/svg/default.svg', 
   callToAction: {
@@ -109,8 +109,11 @@ Note: the callback can be invoked several times. For example, a visitor might pu
 In order to purchase keys, Unlock provides a modal which lets the user pick the lock of their choice (based on the configuration above). The modal can be loaded by invoking the following:
 
 ```
-window.unlockProtocol && unlockProtocol.loadCheckoutModal()
+window.unlockProtocol && window.unlockProtocol.loadCheckoutModal()
 ```
 
 It is good practice to ensure that the ​unlockProtocol​ object is defined before invoking the
 `loadCheckoutModal()` ​function. 
+
+
+[Our blog](https://unlock-protocol.com/blog/) shows multiple example of integration on existing CMS or front end web frameworks.
