@@ -6,6 +6,7 @@ Here are some resources to get started:
 
 * [[Introduction to Unlock]]
 * [Demo Video](https://www.youtube.com/watch?v=B1OVnU2Rw8A)
+* [Adding a lock to your site](https://github.com/unlock-protocol/unlock/wiki/Integrating-Unlock-on-your-site) 
 * [[Frequently Asked Questions]]
 * [[Roadmap]]
 
