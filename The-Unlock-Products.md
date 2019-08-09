@@ -2,6 +2,7 @@ It is often hard to define what Unlock is and what it is not. This document prov
 
 # A high level overview of the Ethereum architecture
 
+```
 ----------------------------------
             Wallets
 ----------------------------------
@@ -13,6 +14,7 @@ It is often hard to define what Unlock is and what it is not. This document prov
 ----------------------------------
         EVM (state machine)
 ----------------------------------
+```
 
 The ethereum blockchain is, before anything else, a network. As of Ethereum 1.x, each node in the network includes an (eventually) identical copy of a virtual computer. These nodes communicate together in order to stay in sync while still being able to evolve its state.
 
