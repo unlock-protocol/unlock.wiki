@@ -1,6 +1,6 @@
 It is often hard to define what Unlock is and what it is not. This document provides an explanation about our "products" and their relationships. But, first, we need a quick reminder of the Ethereum stack and interactions.
 
-# A high level overview of the Ethereum architecture
+# A high level Ethereum architecture
 
 ```
 ----------------------------------
@@ -35,7 +35,7 @@ The protocol is implemented in the form of smart contracts. It is visible in our
 
 # Unlockjs
 
-As we've seen above RPC calls are ways to interract with smart contracts. Unlock-js is a wrapper around these RPC calls to provide specific ways to interract with the smart contracts.
+As we've seen above RPC calls are ways to interact with smart contracts. Unlock-js is a wrapper around these RPC calls to provide specific ways to interact with the smart contracts. The code can be found in our code repository under `/unlock-js`.
 
 # Dapps 
 
@@ -43,20 +43,20 @@ We are building several products at the dapp level with different purposes.
 
 ## The Dashboard
 
-The dashboard is to a tool for creators and consumers. 
+The [dashboard](https://app.unlock-protocol.com/) is to a tool for creators and consumers. 
 For creators it provides a way to deploy or update locks, view key owners, as well as withdraw funds from the locks.
 For consumers, it provides a "keychain" which lets them view all of their keys, the related information, as well as sell or cancel them.
 
 ## The Paywall
 
-The "paywall" is a dapp which lets creators easily add a lock to their website via JavaScript APIs as well as provide a simple interface for consumers to purchase corresponding keys. Examples of integrations can be actual paywalls (similar to what many publisher websites currently provide), but also things like software licenses (where only certain features are available...) etc.
+The "[paywall](https://paywall.unlock-protocol.com)" is a dapp which lets creators easily add a lock to their website via JavaScript APIs as well as provide a simple interface for consumers to purchase corresponding keys. Examples of integrations can be actual paywalls (similar to what many publisher websites currently provide), but also things like software licenses (where only certain features are available...) etc.
 
 We also provide several products which are using the paywall infrastructure. For example you could look at our "donations" product.
 
 
 ## Tickets
 
-Tickets is an application which lets event organizers sell tickets to their event in the form of keys to a lock. Organizers can create an event, attendees can purchase keys and the organizers can then check the validity of these keys at the event itself.
+[Tickets](https://tickets.unlock-protocol.com/) is an application which lets event organizers sell tickets to their event in the form of keys to a lock. Organizers can create an event, attendees can purchase keys and the organizers can then check the validity of these keys at the event itself.
 
 # User accounts
 
