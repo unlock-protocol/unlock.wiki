@@ -64,7 +64,7 @@ module.exports = {
 
 20. Actually push/deploy the new implementation: `npm run zos -- push`. 
 
-21. The next and final step aims at actually replacing the implementation in the proxy. In order to achieve this, we need to create a multisig transaction using one of our gnosis wallet (for [rinkeby](https://rinkeby.etherscan.io/address/0x04e855D82c079222d6bDBc041F6202d5A0137267#code) and/or [mainnet](0xa39b44c4AFfbb56b76a1BF1d19Eb93a5DfC2EBA9). Go to https://wallet.gnosis.pm
+21. The next and final step aims at actually replacing the implementation in the proxy. In order to achieve this, we need to create a multisig transaction using one of our gnosis wallet (for [rinkeby](https://rinkeby.etherscan.io/address/0x04e855D82c079222d6bDBc041F6202d5A0137267#code) and/or [mainnet](https://etherscan.io/address/0xa39b44c4affbb56b76a1bf1d19eb93a5dfc2eba9). Go to https://wallet.gnosis.pm
 
 22. As one of the authorized signers, click on `Add` under the "Multisig transactions" section. Enter the destination: it should be the address of the proxyAdmin, then, enter the proxy address (this should be the main address for the Unlock contract) and finally enter the address for the new implementation.
 
