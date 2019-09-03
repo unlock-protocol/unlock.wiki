@@ -26,7 +26,7 @@
 ...
 
 
-* What crypt wallet can I use?
+* What crypto wallet can I use?
 
 ...
 
