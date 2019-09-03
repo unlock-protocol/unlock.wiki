@@ -36,3 +36,8 @@
 ...
 
 
+* I have purchase a key to unlock the ads free experience and yet I still see ads: why is that?
+
+...
+
+
