@@ -1,8 +1,8 @@
-* What is the Forbes ads free experience?
+* What is the Forbes ad free experience?
 
 ...
 
-* How can I benefit from the ads free experience on Forbes.com?
+* How can I benefit from the ad free experience on Forbes.com?
 
 ...
 
@@ -30,13 +30,17 @@
 
 ...
 
+* Can I pay by Credit Card or do I have to use a Crypto Wallet?
+
+...
+
 
 * Why do I have to pay fees to purchase the ad free experience key?
 
 ...
 
 
-* I have purchase a key to unlock the ads free experience and yet I still see ads: why is that?
+* I purchased a key to unlock the ad free experience but I still see ads. Why is that?
 
 ...
 
