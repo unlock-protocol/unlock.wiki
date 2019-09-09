@@ -18,6 +18,7 @@ In order to benefit from the Forbes ad free experience, visitors need the follow
 ### What is Ethereum?
 
 Ethereum is a global, decentralized platform for money and new kinds of decentralized applications.
+We recommend looking at [this intro video](https://www.ethos.io/what-is-ethereum/).
 
 ### What is Unlock?
 
