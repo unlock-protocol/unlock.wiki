@@ -69,3 +69,6 @@ Second, you want to make sure that the wallet actually is "enabled" for the site
 
 Finally, your key might have expired! The keys for the Forbes are valid for 1 day or 1 week, depending on which you purchased. If it did expire, you should purchase a new one to extend your ad free experience.
 
+### How can I get help?
+
+Please, reach out to hello@unlock-protocol.com by email or get in touch with us on our website https://unlock-protocol.com/ by clicking on the "Messaging" icon in the lower right corner. We'll gladly help you!
