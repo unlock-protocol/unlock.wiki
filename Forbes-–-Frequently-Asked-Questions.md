@@ -3,7 +3,7 @@
 Forbes is a business magazine. They publish content on their website at [forbes.com](https://forbes.com). That content is currently monetized through advertisements.
 
 The *Forbes ad free experience* allows forbes.com visitors to remove all adverts displayed on forbes.com for a small membership fee. This experience is provided through [Unlock](https://unlock-protocol.com/)'s protocol by purchasing an access key to any of the locks offered by Forbes.
-They currently offer 2 different locks: one for a a day long ad free experience, and one for a week long ad free experience.
+They currently offer 2 different locks: one for a day-long ad free experience, and one for a week-long ad free experience.
 
 
 ### How can I benefit from the ad free experience on Forbes.com?
