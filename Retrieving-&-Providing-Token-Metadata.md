@@ -16,7 +16,7 @@ We provide two layers or metadata: defaults for all keys associated with this lo
 
 Send a PUT request to: `<locksmith host>/api/key/<Lock Address>`
 
-The request is expected to be singed in a fashion similar to the way other request to Locksmith have been signed.
+The request is expected to be singed in a fashion similar to the way other [request to Locksmith have been signed](https://github.com/unlock-protocol/unlock/wiki/Signing-Request-for-Locksmith).
 
 Example body:
 ```
