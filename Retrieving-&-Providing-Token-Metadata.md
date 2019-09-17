@@ -21,7 +21,7 @@ Send a put request to:
 The request is expected to be singed in a fashion similar to the way other request to Locksmith have been signed.
 
 Example body:
-
+```
     {
         types: {
           EIP712Domain: [
@@ -56,8 +56,8 @@ Example body:
     ,
       }
     }
-
- Request to update  Key Specific details are quite similar, expecting payloads of the following shape:
+```
+Request to update  Key Specific details are quite similar, expecting payloads of the following shape:
 
 Example body:
 
