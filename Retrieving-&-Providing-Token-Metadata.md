@@ -5,7 +5,7 @@ The standard allows for the tokens to have accompanying metadata associated.  As
 Locksmith, a web service handling data needs for Unlock, serves this metadata. 
 
 ## Retrieving Key Metadata
-Send a GET request to: `<locksmith host>'/api/key/<lock address>/<token id>`
+Send a GET request to: `<locksmith host>/api/key/<lock address>/<token id>`
 
 ## Updating Key Metadata
 
