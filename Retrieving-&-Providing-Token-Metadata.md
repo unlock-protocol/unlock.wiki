@@ -1,4 +1,4 @@
-The Unlock Protocol's Lock contracts are contracts that yield Non fungible tokens that comply with the ERC 721 Standard.
+The Unlock Protocol's Lock contracts are contracts that yield Non fungible tokens that comply with the [ERC 721 Standard](http://erc721.org/).
 
 The standard allows for the tokens to have accompanying metadata associated.  Associated metadata can be used to support a number of downstream use case.
 
