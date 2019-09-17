@@ -19,7 +19,7 @@ Send a PUT request to: `<locksmith host>/api/key/<Lock Address>`
 The request is expected to be singed in a fashion similar to the way other [request to Locksmith have been signed](https://github.com/unlock-protocol/unlock/wiki/Signing-Request-for-Locksmith).
 
 Example body:
-```
+```javascript
     {
         types: {
           EIP712Domain: [
@@ -60,7 +60,7 @@ Example body:
 Request to update  Key Specific details are quite similar, expecting payloads of the following shape:
 
 Example body:
-
+```javascript
     {
         types: {
           EIP712Domain: [
@@ -84,7 +84,7 @@ Example body:
               },
             },
       }
-
+```
 There is also a rudimentary script provided, allowing for the easy update of metadata when appropriate. 
 
 [https://github.com/unlock-protocol/unlock/tree/master/locksmith/scripts/metadataUpload](https://github.com/unlock-protocol/unlock/tree/master/locksmith/scripts/metadataUpload)
