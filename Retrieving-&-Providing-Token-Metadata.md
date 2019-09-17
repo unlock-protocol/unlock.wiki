@@ -4,19 +4,17 @@ The standard allows for the tokens to have accompanying metadata associated.  As
 
 Locksmith, a web service handling data needs for Unlock, serves this metadata. 
 
-Retrieving Key Metadata
+## Retrieving Key Metadata
+Send a GET request to: `<locksmith host>'/api/key/<lock address>/<token id>`
 
-`<locksmith host>'/api/key/<lock address>/<token id>`
+## Updating Key Metadata
 
 The Lock owner, has the ability to update the token metadata as they see fit. 
-
 We provide two layers or metadata: defaults for all keys associated with this lock and key specific metadata.
 
-Providing default metadata for all keys associated with a Lock.
+### Providing default metadata for all keys associated with a Lock.
 
-Send a put request to: 
-
-<locksmith host>`/api/key/<Lock Address>`
+Send a PUT request to: `<locksmith host>/api/key/<Lock Address>`
 
 The request is expected to be singed in a fashion similar to the way other request to Locksmith have been signed.
 
@@ -57,6 +55,8 @@ Example body:
       }
     }
 ```
+
+### Updating Key Specific Details
 Request to update  Key Specific details are quite similar, expecting payloads of the following shape:
 
 Example body:
