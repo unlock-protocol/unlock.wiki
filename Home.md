@@ -26,7 +26,7 @@ Here are some resources to get started:
 
 * [[Front end principles]]
 * [[Redux store]]
-* [[Smart Contracts Deployments and Upgrades]]
+* [[Releasing-a-new-version-of-the-contracts]]
 
 ## Design
 * [[Unlock Product Design]]
