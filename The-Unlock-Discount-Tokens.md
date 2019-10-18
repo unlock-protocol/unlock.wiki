@@ -49,6 +49,8 @@ The amount of tokens that Alice receives is calculated during the key purchase t
 In order to avoid "self referrals" (abusers making referrals to themselves for locks they own), we must limit the value of the tokens received the amount of gas spent for the key purchase. For this, we use an oracle (Uniswap) to find the price of the UDT tokens in Ether and grant tokens based on the amount of gas spent in Ether. 
 When Bob purchases a new key, he spents k Ether in fees (gas price X gas). Uniswap provides a real time value for the price of UDT in Ether (p Ether per UDT) which means that Alice receives p/k UDT.
 
+Additionally, the reward is capped so that the growth of supply cannot be bigger than 50% of the growth of the GDP. For each referral, we can measure how much the GDP has grown since the previous referral, so we can measure how much at most the supply of UDT should grow, capping it half the growth of the GDP.
+
 Renewals (users extending the duration of a key they previously purchased) cannot be the result of a referral (the contract will ignore the referrer if one is passed when a user purchases a key that they previously owned).
 
 Note: In the early days, since we will not have a Uniswap contract to get a market value from, we will arbitrarily encode a token value which can be changed by the Unlock contract owner. It is expected that this value may be changed as the network grows and as we observe user behaviors, until a Uniswap contract exists and provides a good market value. Our goal will be to limit the amount of self-referrals while still making it attractive for people to actually perform (legit) referrals.
