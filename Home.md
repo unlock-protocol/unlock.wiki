@@ -14,18 +14,16 @@ Here are some resources to get started:
 
 * [[Getting Started]]
 * [Community Code of Conduct](https://github.com/unlock-protocol/unlock/blob/master/CODE_OF_CONDUCT.md)
-
-## Development
 * [[How we work]]
 * [Projects](https://github.com/unlock-protocol/unlock/projects)
-* [[Running Unlock in dev]]
-* [[Running tests]]
-* [Integration Test Thinking](https://github.com/unlock-protocol/unlock/wiki/Integration-Test-Thinking)
 
 ### Development Guides
 
 * [[Front end principles]]
 * [[Releasing-a-new-version-of-the-contracts]]
+* [[Running Unlock in dev]]
+* [[Running tests]]
+* [Integration Test Thinking](https://github.com/unlock-protocol/unlock/wiki/Integration-Test-Thinking)
 
 ## Design
 * [[Unlock Product Design]]
