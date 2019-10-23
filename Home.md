@@ -19,6 +19,7 @@ Here are some resources to get started:
 
 ### Development Guides
 
+* [[Norms and Conventions]]
 * [[Front end principles]]
 * [[Releasing-a-new-version-of-the-contracts]]
 * [[Running Unlock in dev]]
@@ -29,6 +30,4 @@ Here are some resources to get started:
 * [[Unlock Product Design]]
 * Design Library & Resources — WIP
 
-## Unlock team
 
-* [[Norms and Conventions]]
