@@ -63,3 +63,14 @@ This applies to any of our applications, but we'll take `unlock-app` as an examp
 ```
 cd unlock-app && npm run dev
 ```
+
+## Running unlock on Kovan testnet
+With our current setup, users can interact with the Rinkeby testnet here: [Unlock-Staging](https://staging.unlock-protocol.com/)
+For those who want to make use of the Kovan testnet, we do have a solution for this. Note that for now, the integration is only functional for the dashboard, not the paywall. 
+In order to make this work, there are a couple things you will need to do:
+
+1. Make sure that , in `env.dev.local`, your `ETHEREUM_ADDRESS` is set and has enough kovan-eth to deploy a lock. The best way I've found to do this is to visit this forum and comment with your kovan-ethereum address: https://gitter.im/kovan-testnet/faucet
+
+2.) Once docker is up and running (as described in step 4 above), in the `unlock-app` directory run: 
+
+`$ UNLOCK_ENV=dev-kovan npm run dev`
