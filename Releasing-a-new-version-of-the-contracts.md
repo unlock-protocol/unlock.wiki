@@ -67,13 +67,13 @@ module.exports = {
 
 20. Actually push/deploy the new implementation: `npm run zos -- push`. 
 
-22. Configure the newly deployed unlock contract version to set the right template address as well as, if applicable, the tokenURI and the ticker for the ERC721 tokens. 
-
 21. The next and final step aims at actually replacing the implementation in the proxy. In order to achieve this, we need to create a multisig transaction using one of our gnosis wallet (for [rinkeby](https://rinkeby.etherscan.io/address/0x04e855D82c079222d6bDBc041F6202d5A0137267#code) and/or [mainnet](https://etherscan.io/address/0xa39b44c4affbb56b76a1bf1d19eb93a5dfc2eba9). Go to https://wallet.gnosis.pm
 
 22. As one of the authorized signers, click on `Add` under the "Multisig transactions" section. Enter the destination: it should be the address of the proxyAdmin and the [ABI for the proxyAdmin](https://gist.githubusercontent.com/nfurfaro/88455c0e25baebb277c7e91829cce935/raw/9e87742c0d05f142603f2d4ebe9cb9adaa7700e8/ProxyAdmin.abi.json). Then, select the `Upgrade` function enter the proxy address (this should be the main address for the Unlock contract) and finally enter the address for the new implementation (all of the addresses are in the updated `zos.*.json` file.
 
-23. The transaction needs multiple approvals. Once they have been performed, the Unlock contract upgrade is performed!
+23. Configure the upgraded unlock contract version to set the right template address as well as, if applicable, the tokenURI and the ticker for the ERC721 tokens using the multisig wallet as well!
+
+24. The transactions needs multiple approvals. Once they have been performed, the Unlock contract upgrade is performed!
 
 Fin
 
