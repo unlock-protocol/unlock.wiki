@@ -71,7 +71,7 @@ module.exports = {
 
 21. The next and final step aims at actually replacing the implementation in the proxy. In order to achieve this, we need to create a multisig transaction using one of our gnosis wallet (for [rinkeby](https://rinkeby.etherscan.io/address/0x04e855D82c079222d6bDBc041F6202d5A0137267#code) and/or [mainnet](https://etherscan.io/address/0xa39b44c4affbb56b76a1bf1d19eb93a5dfc2eba9). Go to https://wallet.gnosis.pm
 
-22. As one of the authorized signers, click on `Add` under the "Multisig transactions" section. Enter the destination: it should be the address of the proxyAdmin, then, enter the proxy address (this should be the main address for the Unlock contract) and finally enter the address for the new implementation.
+22. As one of the authorized signers, click on `Add` under the "Multisig transactions" section. Enter the destination: it should be the address of the proxyAdmin and the [ABI for the proxyAdmin](https://gist.githubusercontent.com/nfurfaro/88455c0e25baebb277c7e91829cce935/raw/9e87742c0d05f142603f2d4ebe9cb9adaa7700e8/ProxyAdmin.abi.json) then, enter the proxy address (this should be the main address for the Unlock contract) and finally enter the address for the new implementation.
 
 23. The transaction needs multiple approvals. Once they have been performed, the Unlock contract upgrade is performed!
 
