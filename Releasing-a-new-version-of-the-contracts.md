@@ -41,7 +41,7 @@ We use the ZeppelinOs Library to make our contracts upgradeable. This pattern ro
 We also used a Gnosis MultiSig wallet to own the Unlock contract as well as control the upgrades through the smart contract. Here are the steps to perform the upgrade.
 
 12. Starting at version 1.2, we use templates for locks (this saves a lot of gas). Make sure you deploy the template on the corresponding network. It can be deployed from any address (does not have to be thru the multisig). For this, use the `scripts/deploy-template.js` inside of the `unlock-js` folder. It contains all the required code.
-IMPORTANT: we need to initialize this template as well ([sample transaction](https://rinkeby.etherscan.io/tx/0x37da1685ece50604feb683c3d941ece3565376240d18205ae24032b30b277e66)), to make sure that no one can self-destruct it which would break all existing locks on that version.
+IMPORTANT: we need to initialize this template as well ([sample transaction](https://etherscan.io/tx/0x8d7f6621ce92cd69ca08ed27b10983beda10ddc6717885cb44bd6b0d1cf49f23)), to make sure that no one can self-destruct it which would break all existing locks on that version.
 
 13. Check-out the mono repo to the git commit of the smart contract version you're trying to upgrade. 
 
