@@ -53,7 +53,7 @@ IMPORTANT: we need to initialize this template as well ([sample transaction](htt
 
 17. Make sure you have the latest version of `zos.rinkeby.json` or `zos.mainnet.json` (depending on the network to use). This is key because this file includes the current addresses for the implementation and Zos will check whether this matches what it expects it to be.
 
-18. Build the contracts thru Zos (zos insists on compiling the contracts itself apparently): `npm run zos -- add Unlock`
+18. Build the contracts thru Zos (zos insists on compiling the contracts itself apparently): `npm run zos compile --optimizer on --solc-version 0.5.14 --evm-version istanbul`
 
 19. Set-up the wallet: set an `RINKEBY_PROVIDER_URL` or `MAINNET_PROVIDER_URL` environment variable and create a file (`mnemonic.rinkeby` or `mnemonic.mainnet`) which includes the following (check the `truffle-config.js` file for details). 
 
