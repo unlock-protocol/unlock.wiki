@@ -47,7 +47,7 @@ IMPORTANT: we need to initialize this template as well ([sample transaction](htt
 
 14. Make a full clean up and re-install the dependencies `yarn nuke && yarn`. This guarantees that the contracts which will be rebuilt are perfectly identical to the ones in the package.
 
-15. In the smart contract folder, build the contracts with the openzeppelin cli (oz insists on compiling the contracts itself apparently): `yarn zos compile --optimizer on --solc-version 0.5.14 --evm-version istanbul`
+15. In the smart contract folder, build the contracts with the openzeppelin cli (oz insists on compiling the contracts itself apparently): `yarn zos compile --optimizer on --solc-version <use version from our truffle-config.js> --evm-version <use version from our truffle-config.js>`
 (Check . the `truffle-config.js` file for the version you want to release for the correct compiler details)
 
 16. Important: diff the build artifacts (bytecode) for  `Unlock.json` and `PublicLock.json` with the same file in the npm package for the version to be deploy. They should be identical (minus path and timestamps when built on different machines or at different times).
