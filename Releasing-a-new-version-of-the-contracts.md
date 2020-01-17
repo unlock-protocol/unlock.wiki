@@ -21,7 +21,7 @@ After that, do not forget to update the version returned by both Unlock.sol and 
 
 You can find example of this work in [this Pull Request](https://github.com/unlock-protocol/unlock/pull/3602).
 
-6. Add the new module to `unlock-js` as a dev dependency (`npm install --save-dev ...`)
+6. Add the new module to `unlock-js` as a dev dependency (`yarn add [package] --dev`)
 
 7. After that, add the new module to the code. Start by reading instructions in the README file.
 Then, the easiest way to achieve this is to look at all places where previous versions are used and just add the new version. Additionally create `unlock-js/src/v1x/` and the matching `unlock-js/src/__tests__/v1x` where the custom implementations for the new abi will live. [duplicating the code from the previous version is probably a way to get started].
