@@ -6,9 +6,9 @@ The process is this:
 
 1. Make the required changes to the smart contracts. Merge them into master.
 
-2. Build the contracts. In order to guarantee a clean build it is safe to run `npm run nuke` and `npm ci` to make sure we are using a fully "clean" environment. Then run `npm run build`
+2. Build the contracts. In order to guarantee a clean build it is safe to run `yarn nuke && yarn` to make sure we are using a fully "clean" environment. Then run `yarn build`
 
-3. Create a new repo under `smart-contracts/published-npm-modules` in which we copy the compiled contract artifacts (`PublicLock.json` and `Unlock.json`). Make sure to update the `README` and `package.json` (look for examples in other previously packaged ABIs) . Include the change log and git commit id so that we can easily trace back the artifacts to a commit in the code.
+3. Create a new repo under `smart-contracts/published-npm-modules` in which we copy the compiled contract artifacts (`PublicLock.json` and `Unlock.json`). Make sure to update the `README` and `package.json` (look for examples in other previously packaged ABIs) . Include the change log and git commit id so that we can easily trace back the artifacts to a commit in the code. Also include the interfaces for PublicLock and Unlock.
 
 4. Open a pull request and merge this in master.
 
@@ -45,17 +45,16 @@ IMPORTANT: we need to initialize this template as well ([sample transaction](htt
 
 13. Check-out the mono repo to the git commit of the smart contract version you're trying to upgrade. 
 
-14. Make a full clean up and re-install the dependencies `npm run nuke && npm ci`. This guarantees that the contract which will be rebuilt are perfectly identical to the ones in the package.
+14. Make a full clean up and re-install the dependencies `yarn nuke && yarn`. This guarantees that the contracts which will be rebuilt are perfectly identical to the ones in the package.
 
-15. In the smart contract folder, `npm run build` to build the contracts.
+15. In the smart contract folder, build the contracts with the openzeppelin cli (oz insists on compiling the contracts itself apparently): `yarn zos compile --optimizer on --solc-version 0.5.14 --evm-version istanbul`
+(Check . the `truffle-config.js` file for the version you want to release for the correct compiler details)
 
-16. Important: diff the build artifacts `Unlock.json` and `PublicLock.json` with the same file in the npm package for the version to be deploy. They should be identical (minus path and timestamps when applicable).
+16. Important: diff the build artifacts (bytecode) for  `Unlock.json` and `PublicLock.json` with the same file in the npm package for the version to be deploy. They should be identical (minus path and timestamps when built on different machines or at different times).
 
-17. Make sure you have the latest version of `rinkeby.json` or `mainnet.json` (depending on the network to use). This is key because this file includes the current addresses for the implementation and Zos will check whether this matches what it expects it to be. These files can be found in `Unlock/smart-contracts/.openzeppelin/`
+17. Make sure you have the latest version of `rinkeby.json` or `mainnet.json` (depending on the network to use). This is key because this file includes the current addresses for the implementation and openzeppelin will check whether this matches what it expects it to be. These files can be found in `Unlock/smart-contracts/.openzeppelin/`
 
-18. Build the contracts thru Zos (zos insists on compiling the contracts itself apparently): `npm run zos compile --optimizer on --solc-version 0.5.14 --evm-version istanbul`
-
-19. Set-up the wallet: set an `RINKEBY_PROVIDER_URL` or `MAINNET_PROVIDER_URL` environment variable and create a file (`mnemonic.rinkeby` or `mnemonic.mainnet`) which includes the following (check the `truffle-config.js` file for details). 
+18. Set-up the wallet: set an `RINKEBY_PROVIDER_URL` or `MAINNET_PROVIDER_URL` environment variable and create a file (`mnemonic.rinkeby` or `mnemonic.mainnet`) which includes the following (check the `truffle-config.js` file for details). 
 
 ```
 module.exports = {
@@ -64,9 +63,9 @@ module.exports = {
 }
 ```
 
-19. Create a new zos session: `npm run zos -- session --network rinkeby --from 0x33ab07dF7f09e793dDD1E9A25b079989a557119A --expires 3600`. 
+19. Create a new openzeppelin session: `yarn zos session --network rinkeby --from <YOUR_ADDRESS_HERE> --expires 3600`. 
 
-20. Actually push/deploy the new implementation: `npm run zos -- push`. 
+20. Actually push/deploy the new implementation: ` yarn zos push`. 
 
 21. The next and final step aims at actually replacing the implementation in the proxy. In order to achieve this, we need to create a multisig transaction using one of our gnosis wallet (for [rinkeby](https://rinkeby.etherscan.io/address/0x04e855D82c079222d6bDBc041F6202d5A0137267#code) and/or [mainnet](https://etherscan.io/address/0xa39b44c4affbb56b76a1bf1d19eb93a5dfc2eba9). Go to https://wallet.gnosis.pm
 
