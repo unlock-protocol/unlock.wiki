@@ -51,7 +51,7 @@ IMPORTANT: we need to initialize this template as well ([sample transaction](htt
 
 16. Important: diff the build artifacts `Unlock.json` and `PublicLock.json` with the same file in the npm package for the version to be deploy. They should be identical (minus path and timestamps when applicable).
 
-17. Make sure you have the latest version of `zos.rinkeby.json` or `zos.mainnet.json` (depending on the network to use). This is key because this file includes the current addresses for the implementation and Zos will check whether this matches what it expects it to be.
+17. Make sure you have the latest version of `rinkeby.json` or `mainnet.json` (depending on the network to use). This is key because this file includes the current addresses for the implementation and Zos will check whether this matches what it expects it to be. These files can be found in `Unlock/smart-contracts/.openzeppelin/`
 
 18. Build the contracts thru Zos (zos insists on compiling the contracts itself apparently): `npm run zos compile --optimizer on --solc-version 0.5.14 --evm-version istanbul`
 
