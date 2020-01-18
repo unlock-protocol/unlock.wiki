@@ -15,6 +15,8 @@ Note: it is currently not possible to migrate key metadata from a lock to anothe
 
 ### 2. Granting keys to the new lock for free to all members of the old lock
 
+You can get a list of all existing members here: https://app.unlock-protocol.com/members/?locks=<your-original-lock-address>
+
 ...
 
 ### 3. Expiring and deleting keys on the old lock.
