@@ -1,10 +1,11 @@
 Sometimes, creators will want to migrate users from a lock of theirs, to another new one. 
 It is important to note that migrating is not strictly required. Another approach might be to block purchases on the old lock (TK) and wait for all past keys to expire... while members renew their memberships on the new lock.
 
-There are essentially 3 steps:
+There are essentially the following steps:
 1. Creating a new lock, and adding it to your application or website (along with the old one at first)
-2. Granting keys to the new lock for free to all members of the old lock
-3. Expiring and deleting keys on the old lock.
+2. `disable` the original lock to ensure you don't miss any recent key purchases while you complete this process.
+3. Granting keys to the new lock for free to all members of the old lock
+4. `destroy` the original lock.  This will withdraw any funds remaining in that contract and free up storage on the blockchain.  Old keys will no longer be accessible.
 
 Note: it is currently not possible to migrate key metadata from a lock to another one.
 
