@@ -17,6 +17,10 @@ Note: it is currently not possible to migrate key metadata from a lock to anothe
 
 You can get a list of all existing members here: https://app.unlock-protocol.com/members/?locks=<your-original-lock-address>
 
+Call `grantKeys` on the new lock with each address and the expiration date of their key.  This allows you to transfer all the state for a seamless end-user experience.
+
+`grantKeys` accepts arrays of data so that you can typically migrate all your users at once. If you have a very large number of keys to grant you may need to submit multiple transactions.
+
 ...
 
 ### 3. Expiring and deleting keys on the old lock.
