@@ -22,4 +22,5 @@
   * [[Front end principles]]
   * [[Redux store]]
   * [[Releasing a new version of the contracts]]
+  * [[Supporting a New Network]]
  
