@@ -1,0 +1,1 @@
+Unlock is currently live on the ethereum Mainnet, Rinkeby and Kovan networks.
