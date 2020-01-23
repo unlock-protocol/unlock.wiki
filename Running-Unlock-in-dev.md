@@ -17,7 +17,7 @@ cd unlock
 This will install all dependencies required for all the Unlock components (smart contracts and react app).
 
 ```
-npm ci
+yarn
 ```
 
 3. Set up your environment variables
@@ -61,7 +61,7 @@ When starting this script does several things: deploys the unlock smart contract
 This applies to any of our applications, but we'll take `unlock-app` as an example as it is our "main" dashboard:
 
 ```
-cd unlock-app && npm run dev
+cd unlock-app && yarn dev
 ```
 
 ## Running unlock on Kovan testnet
@@ -73,4 +73,4 @@ In order to make this work, there are a couple things you will need to do:
 
 2.) Once docker is up and running (as described in step 4 above), in the `unlock-app` directory run: 
 
-`$ UNLOCK_ENV=dev-kovan npm run dev`
+`$ UNLOCK_ENV=dev-kovan yarn dev`
