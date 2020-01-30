@@ -1,44 +1,42 @@
 This document presents a brief Unlock roadmap and should guide our decisions.
 
-User definitions should be as specific and narrowly-defined as possible, so as to guide our research and help us allow the user to be our referee on product decisions.
+As of January 2020, the Unlock ecosystem consists of the following:
+- a set of smart contracts which let creators deploy their locks, as well as lets consumer unlock the locks
+- an unlockjs library which developers can use to interact with the contracts
+- a paywall application which can be embedded on any web site or application to limit access to members and then lets users purchase keys to unlock content
+- an unlock-app application that lets creators deploy their lock and view their members, as well as lets consumers view the keys they purchased and interact with them (keychain). The Unlock app also provides user accounts that enable people to create an account with their email and password and then purchase keys with their credit cards through Unlock Inc.
 
-# Version 0
+In the next few months we will focus on the following projects.
 
-## User
+# Paywall refactor
 
-Both creators and consumers are early-adopting crypto users, who have a wallet and use it. Content being sold is likely technical in nature, and consumers are therefore people who are interested in such topics.
+Our paywall application does not have a great design/architecture. We are moving the "key purchase" logic off of it and into the unlock-app. The rationale here is that the paywall application mostly does not have a UI and needs to be extremely simple and lightweight as it can be loaded on many websites by many visitors. Once the unlock-app implements the key purchase logic, we can remove this part from the paywall application itself.
 
-## Product
+Additionally, the key purchase experience will be "augmented" with the ability to 
+1. save metadata (this is already being implemented inside of the paywall)
+2. enable "swap and purchase" which lets the users swap ERC20/Ether for others and purchase a key in a single transaction.
 
-The goal of this first version is to provide a bare bones first version of the protocol and its "paywall" application.
+# User Accounts
 
-Creators can create their lock using Eth, they can withdraw from them and user can purchase keys using Eth.
-Creators can then embed a JS snippet on their sites which will allow users to purchase keys or views the content of the page if they own a key.
+Our user accounts are fairly "constrained". We want to let users create them through Google's OAuth (on top of email) so we can store the private key inside of the users' Google Drive. This will provide a much smoother experience to non-crypto users.
 
-# Version 1
+We also want to let crypto wallet users have the ability to store their credit card information in order to let them purchase a key through Unlock with their credit cards if they do not have the required amount of crypto currency on their wallets. 
 
-## User
+We need to improve the "logged in" state of the Unlock app so that it is persisted between refreshes, but still "secured" (requires the user to enter their password or re-authenticate with Google) to perform an action which requires their private-key.
 
-In this version, the user expands to consumers who don't know or care about crypto, but want to easily pay for content produced by the creator.
+# Credit card payments
 
-The creator needs a way to sell their content more easily on the web, and is either a crypto enthusiast, or otherwise finds traditional payment gateways to be to cumbersome or restrictive.
+Our current approach to credit card payments will be improved.
+For every lock, we want the lock owner to be able to "enable" credit card payments from the dashboard, without any intervention from us. This requires the ability for lock owners to grant us the "right" to grant keys for free. This will let us to "pay" the lock in an "asynchronous" (could even be off-chain) way for key purchases which have been performed through our Stripe account. It is important to note that we will change our approach to fees in that case in order to show the same price to crypto and non-crypto users, abstracting away for consumers the presence of fees (stripe, gas,...). We will also charge creators a percentage of the key purchase for any key purchase performed through credit cards. 
+Another improvement would be to provide the ability to lock owners to submit their own Stripe API key, which would remove any risk for us.
 
-## Product
 
-This version opens Unlock to more users, including users who do not necessarily know or care about crypto, while still using the decentralized protocol at its heart.
+# Meta Transactions
 
-Creators can create locks and ask to be paid using an ERC20 stable coin. Users can checkout using their credit card on StableCoin Locks but Unlock Inc takes a fee for the service of buying a key on their behalf. Unlock Inc will approve each lock for which we offer this service.
+In our quest to provide a seamless experience, one of the important roadblocks are gas fees paid by consumers. To solve this problem, we need to move to meta-transactions for most key purchases. 
+In this new approach, rather than sending a transaction, a user will be signing the transaction for some other sender to execute. We should expect to be one of the many services sending transactions on behalf of users.
+Since this will eventually not be sustainable, we should also implement a mechanism whereby locks are "refunding" (and more!) the gas spent from their own proceeds. When doing so we also create a new class of economic actors in the Unlock ecosystem (after creators and consumers): the "miners" whose job is to process transactions and be paid for this.
+The next step in the meta-transaction approach is to enable recurring transactions. Instead of signing a single key purchase (which should, of course, remain an option) the user can sign a recurring transaction which can be executed several time, as the "current" key is either expired or about to expire.
 
-# Version 2
 
-## User
 
-Creators are publishers who need to easily sell access to their content, which could be via paywall, mailing list, or one-off purchase. They need a low-friction way to convert and sell to as many consumers as possible. Content can also be monetized via a patronage model.
-
-Consumers are affluent users who want to buy quality content on the web as easily as possible. In the patronage model, they wish to provide access for others or for the public good.
-
-## Product
-
-This version introduces network effects which will foster massive adoption for the protocol by rewarding earlier adopters.
-
-Keys can be traded by users (using 0x or other decentralized exchange protocols). We also implement the discount token mechanism: key owners making referrals are rewarded with discount tokens, which they can use to claim discounts on later purchases. 
