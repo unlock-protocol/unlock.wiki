@@ -15,11 +15,6 @@
   * [Project milestones](https://github.com/unlock-protocol/unlock/projects)
   * [[Running Unlock in dev]]
   * [[Running tests]]
-  * [Integration Test Thinking](https://github.com/unlock-protocol/unlock/wiki/Integration-Test-Thinking)
-
-* Development principles
-  * [[Front end principles]]
-  * [[Redux store]]
   * [[Releasing a new version of the contracts]]
   * [[Supporting a New Network]]
  
