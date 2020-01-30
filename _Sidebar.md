@@ -3,9 +3,8 @@
 * About Unlock
   * [[Introduction to Unlock]]
   * [[The Unlock Products]]
-  * [[Integrating Unlock on your site]]
-  * [[Frequently Asked Questions]]
   * [[Roadmap]]
+  * [[Frequently Asked Questions]]
 
 * Contributing
   * [[Getting Started]]
