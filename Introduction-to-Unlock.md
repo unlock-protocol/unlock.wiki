@@ -1,15 +1,15 @@
-[Unlock](https://unlock-protocol.com) is an **access control protocol** that enables creators 
+[Unlock](https://unlock-protocol.com) is a **protocol for memberships** that enables creators 
 to monetize their work directly - without relying on a middleman.
 
 Consumers manage all of their subscriptions in a consistent way, as well as earn discounts when 
 they share the best content and applications they use.
 
-## Access permissions on the blockchain
+## Memberships
 
-Unlock is an open _protocol_ for payments on the web.
+Unlock is an open _protocol_ for memberships on the web.
 
-Creators place a _lock_ on their content. (This could be an article, or a software app, a whole site, a mailing list,
-or anything where taking a payment could be appropriate.) Consumers can then purchase a _key_ to access that content. 
+Creators place a _lock_ on their work. (This could be an article, or a software app, a whole site, a mailing list,
+or anything where taking a payment could be appropriate...) Consumers can then purchase a _key_ to access that work. 
 Creators can decide how expensive keys to their locks are, how many keys can exist, and how long they last for. 
 Creators can create an unlimited number of locks.
 
@@ -20,10 +20,8 @@ for any software application to integrate the Unlock protocol, free from licensi
 
 ## A decentralized protocol vs a centralized product
 
-While the open source code in this project is designed to set the standard for what the protocol can do, nobody is forced to
-use our code in order to use the protocol. It would be perfectly reasonable for someone else to 
-build a completely different codebase that uses the protocol. Think of this project as both a reference implementation 
-and the first service to use the open Unlock protocol for payments.
+While the open-source code in this project is designed to set the standard for what the protocol can do, nobody is forced to
+use our code in order to use the protocol. It would be perfectly reasonable for someone else to build a completely different codebase that uses the protocol. Think of this project as both a reference implementation and the first service to use the open Unlock protocol for payments.
 
 ## Why do we need to remove middlemen?
 
