@@ -1,12 +1,12 @@
 # Welcome to the Unlock Protocol wiki!
 
-Here are some resources to get started:
+Here are some documents about Unlock.
+For technical documentation on how to *use* Unlock, please, check our developer documentation site at [https://docs.unlock-protocol.com/](https://docs.unlock-protocol.com/)
 
 ## About Unlock Protocol
 
 * [[Introduction to Unlock]]
 * [[The Unlock Products]]
-* [[Integrating Unlock on your site]]
 * [[Frequently Asked Questions]]
 * [[Roadmap]]
 
