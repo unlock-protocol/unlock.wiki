@@ -1,24 +1,28 @@
-The Unlock team uses a multisig wallet.
-We use the MultiSig wallet provided by Gnosis.
+The Unlock team uses a multi-sig wallet to "own" the Unlock Smart Contract on each chain on which it is deployed.
 
-On Rinkeby the address of the multi sig wallet is `0x04e855D82c079222d6bDBc041F6202d5A0137267`.
+We use the MultiSig wallet provided by [Gnosis](https://wallet.gnosis.io/#/wallets).
 
-# Adding the multi sig wallet.
+* Rinkeby: `0x04e855D82c079222d6bDBc041F6202d5A0137267`
+* Mainnet: `0xa39b44c4AFfbb56b76a1BF1d19Eb93a5DfC2EBA9`.
 
-0. Check the network you're connected to and make sure it is the one you're looking for
+The multi-sig wallet is a smart contract that can be "controlled" by its Owners. Each owner can send transactions that need to be approved/confirmed by other members based on the multi-sig wallet settings. Adding/removing owners is itself a transaction that requires others to approve.
 
-1. Go to [https://wallet.gnosis.pm/#/wallets](https://wallet.gnosis.pm/#/wallets)
+When sending transactions, the owner has to fill the following forms:
 
-2. Click on _Add wallet now._
+<img width="943" alt="image" src="https://user-images.githubusercontent.com/17735/73489368-7a95de00-4378-11ea-99e6-111b4966e704.png">
 
-3. Select the _Restore deployed wallet_ option
+* Destination: where the transaction is sent (most likely a smart contract)
+* Amount: most likely 0 as we do not use the multisig to make payments
+* ABI String: complete or partial ABI string which is used to provide a more readable way to perform transactions
 
-4. Enter `Unlock` in the name and right address in the address field (based on the network you're connected to)
+Once the ABI had been added, select the method and add the attributes.
+After the transaction has been submitted, the owner sends the transaction which is then "stored" in the multi-sig but not executed until enough owners have confirmed it.
 
-5. After this, you should see the Unlock wallet in the list. Click on its name to view details.
+## Future
 
-6. You can view the list of co-owners (click on the chevron on the _Owners_ row)
+In the future, we might want to migrate to using the newest version of Gnosis, called SAFE.
+We may also want to ramp-up our use of Multis which provides a MUCH better UI to interact with the multi-sig wallets, including the fact that it "stores" data so that owners do not have to re-upload the ABI and addresses every time they use a new web browser (the current gnosis UI stores everything in localStorage...)
 
-7. You can also confirm pending transactions on that screen, by clicking on _Confirm_ in front of the ones you;d like to see go through.
 
-8. In the menu bar, you can pick _Transactions_ to initiate new ones to be approved by other co-owners
+
+
