@@ -38,5 +38,6 @@ In this new approach, rather than sending a transaction, a user will be signing 
 Since this will eventually not be sustainable, we should also implement a mechanism whereby locks are "refunding" (and more!) the gas spent from their own proceeds. When doing so we also create a new class of economic actors in the Unlock ecosystem (after creators and consumers): the "miners" whose job is to process transactions and be paid for this.
 The next step in the meta-transaction approach is to enable recurring transactions. Instead of signing a single key purchase (which should, of course, remain an option) the user can sign a recurring transaction which can be executed several time, as the "current" key is either expired or about to expire.
 
+# Unlock Discount Tokens
 
-
+Our version 5 introduced the "skeleton" for our ERC20 contract. The next step will consist in adding the mechanism to mint new tokens upon referrals. This page [[The Unlock Discount Tokens]] highlights the mechanism.
