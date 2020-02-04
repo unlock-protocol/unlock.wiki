@@ -8,7 +8,7 @@ The process is this:
 
 2. Build the contracts. In order to guarantee a clean build it is safe to run `yarn nuke && yarn` to make sure we are using a fully "clean" environment. Then run `yarn build`
 
-3. Create a new repo under `smart-contracts/published-npm-modules` in which we copy the compiled contract artifacts (`PublicLock.json` and `Unlock.json`). Make sure to update the `README` and `package.json` (look for examples in other previously packaged ABIs) . Include the change log and git commit id so that we can easily trace back the artifacts to a commit in the code. Also include the interfaces for PublicLock and Unlock.
+3. Create a new repo under `smart-contracts/published-npm-modules` in which we copy the compiled contract artifacts (`PublicLock.json` and `Unlock.json`). Make sure to update the `README` and `package.json` (look for examples in other previously packaged ABIs) . Include the change log and git commit id so that we can easily trace back the artifacts to a commit in the code. Also include the interfaces for PublicLock and Unlock, remembering to use un-pinned solidity versions, eg: `pragma solidity ^0.5.0;`.
 
 4. Open a pull request and merge this in master.
 
