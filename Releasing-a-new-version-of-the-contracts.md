@@ -71,7 +71,7 @@ module.exports = {
 
 22. As one of the authorized signers, click on `Add` under the "Multisig transactions" section. Enter the destination: it should be the address of the proxyAdmin and the [ABI for the proxyAdmin](https://gist.githubusercontent.com/nfurfaro/88455c0e25baebb277c7e91829cce935/raw/9e87742c0d05f142603f2d4ebe9cb9adaa7700e8/ProxyAdmin.abi.json). Then, select the `Upgrade` function enter the proxy address (this should be the main address for the Unlock contract) and finally enter the address for the new implementation (all of the addresses are in the updated `zos.*.json` file.
 
-23. Configure the upgraded unlock contract version to set the right template address as well as, if applicable, the tokenURI and the ticker for the ERC721 tokens using the multisig wallet as well!
+23. Configure the upgraded unlock contract version to set the right template address as well as, if applicable, the tokenURI and the ticker for the ERC721 tokens using the multisig wallet as well! Remember to revoke the ownership of the Unlock template as a best-practice!
 
 24. The transactions needs multiple approvals. Once they have been performed, the Unlock contract upgrade is performed!
 
