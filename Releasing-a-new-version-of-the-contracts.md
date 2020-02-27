@@ -6,6 +6,8 @@ The process is this:
 
 1. Make the required changes to the smart contracts. Merge them into master.
 
+1.5. Run `yarn verify --apiKey=<your mythx.io key>` and review results.
+
 2. Build the contracts. In order to guarantee a clean build it is safe to run `yarn nuke && yarn` to make sure we are using a fully "clean" environment. Then run `yarn build`
 
 3. Create a new repo under `smart-contracts/published-npm-modules` in which we copy the compiled contract artifacts (`PublicLock.json` and `Unlock.json`). Make sure to update the `README` and `package.json` (look for examples in other previously packaged ABIs) . Include the change log and git commit id so that we can easily trace back the artifacts to a commit in the code. Also include the interfaces for PublicLock and Unlock, remembering to use un-pinned solidity versions, eg: `pragma solidity ^0.5.0;`.
