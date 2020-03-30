@@ -42,17 +42,16 @@ We use the ZeppelinOs Library to make our contracts upgradeable. This pattern ro
 
 We also used a Gnosis MultiSig wallet to own the Unlock contract as well as control the upgrades through the smart contract. Here are the steps to perform the upgrade.
 
-12. Starting at version 1.2, we use templates for locks (this saves a lot of gas). Make sure you deploy the template on the corresponding network. It can be deployed from any address (does not have to be thru the multisig). For this, use the `scripts/deploy-template.js` inside of the `unlock-js` folder. It contains all the required code.
-IMPORTANT: we need to initialize this template as well ([sample transaction](https://etherscan.io/tx/0x8d7f6621ce92cd69ca08ed27b10983beda10ddc6717885cb44bd6b0d1cf49f23)), to make sure that no one can self-destruct it which would break all existing locks on that version. For the initialization, make sure to set the owner param to an address you control. After successful initialization, you can then call the `renounceOwnership` function from this address to leave the template contract with no owner, which is what we want in order to prevent accidental destruction.
+12. Check-out the mono repo to the git commit of the smart contract version you're trying to upgrade. 
 
-13. Check-out the mono repo to the git commit of the smart contract version you're trying to upgrade. 
+13. Make a full clean up and re-install the dependencies `yarn nuke && yarn`. This guarantees that the contracts which will be rebuilt are perfectly identical to the ones in the package.
 
-14. Make a full clean up and re-install the dependencies `yarn nuke && yarn`. This guarantees that the contracts which will be rebuilt are perfectly identical to the ones in the package.
-
-15. In the smart contract folder, build the contracts with the openzeppelin cli (oz insists on compiling the contracts itself apparently): `yarn zos compile --optimizer on --solc-version <use version from our truffle-config.js> --evm-version <use version from our truffle-config.js>`
+14. In the smart contract folder, build the contracts with the openzeppelin cli (oz insists on compiling the contracts itself apparently): `yarn zos compile --optimizer on --solc-version <use version from our truffle-config.js> --evm-version <use version from our truffle-config.js>`
 (Check . the `truffle-config.js` file for the version you want to release for the correct compiler details)
 
-16. Important: diff the build artifacts (bytecode) for  `Unlock.json` and `PublicLock.json` with the same file in the npm package for the version to be deploy. They should be identical (minus path and timestamps when built on different machines or at different times).
+15. Important: diff the build artifacts (bytecode) for  `Unlock.json` and `PublicLock.json` with the same file in the npm package for the version to be deploy. They should be identical (minus path and timestamps when built on different machines or at different times).
+
+16. Starting at version 1.2, we use templates for locks (this saves a lot of gas). Make sure you deploy the template on the corresponding network. It can be deployed from any address (does not have to be thru the multisig). For this, use the `scripts/deploy-template.js` inside of the `unlock-js` folder. It contains all the required code. Save the address of the newly deployed lock template (`PublicLock.sol`) as you'll need to pass it as an arg in step #23
 
 17. Make sure you have the latest version of `rinkeby.json` or `mainnet.json` (depending on the network to use). This is key because this file includes the current addresses for the implementation and openzeppelin will check whether this matches what it expects it to be. These files can be found in `Unlock/smart-contracts/.openzeppelin/`
 
@@ -73,9 +72,11 @@ module.exports = {
 
 22. As one of the authorized signers, click on `Add` under the "Multisig transactions" section. Enter the destination: it should be the address of the proxyAdmin and the [ABI for the proxyAdmin](https://gist.githubusercontent.com/nfurfaro/88455c0e25baebb277c7e91829cce935/raw/9e87742c0d05f142603f2d4ebe9cb9adaa7700e8/ProxyAdmin.abi.json). Then, select the `Upgrade` function enter the proxy address (this should be the main address for the Unlock contract) and finally enter the address for the new implementation (all of the addresses are in the updated `zos.*.json` file.
 
-23. Configure the upgraded unlock contract version to set the right template address as well as, if applicable, the tokenURI and the ticker for the ERC721 tokens using the multisig wallet as well! Remember to revoke the ownership of the Unlock template as a best-practice!
+23. Set the lock template address by calling `setLockTemplate(<Previously_Deployed_Lock_Template_Address_Here>)` on the Unlock Proxy contract for the desired network.
 
-24. The transactions needs multiple approvals. Once they have been performed, the Unlock contract upgrade is performed!
+24. Configure the upgraded unlock contract version to set the right template address as well as, if applicable, the tokenURI and the ticker for the ERC721 tokens using the multisig wallet as well! This is done with a call to the `configUnlock` function on the Unlock Proxy contract for the desired network.
+
+25. The transactions needs multiple approvals. Once they have been performed, the Unlock contract upgrade is performed!
 
 Fin
 
