@@ -74,9 +74,11 @@ module.exports = {
 
 23. Set the lock template address by calling `setLockTemplate(<Previously_Deployed_Lock_Template_Address_Here>)` on the Unlock Proxy contract for the desired network.
 
-24. Configure the upgraded unlock contract version to set the right template address as well as, if applicable, the tokenURI and the ticker for the ERC721 tokens using the multisig wallet as well! This is done with a call to the `configUnlock` function on the Unlock Proxy contract for the desired network.
+24. Configure the upgraded unlock contract version to set the right template address as well as, if applicable, the tokenURI and the ticker(Symbol) for the ERC721 tokens using the multisig wallet as well! This is done with a call to the `configUnlock` function on the Unlock Proxy contract for the desired network. We currently use:
+Symbol: "KEY",
+tokenURI: "https://rinkeby.locksmith.unlock-protocol.com/api/key/"
 
-25. The transactions needs multiple approvals. Once they have been performed, the Unlock contract upgrade is performed!
+25. The transactions need multiple approvals. Once they have been performed, the Unlock contract upgrade is performed!
 
 Fin
 
