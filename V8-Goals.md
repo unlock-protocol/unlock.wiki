@@ -4,3 +4,4 @@ The following list is meant to be a single place to record the features and impr
 Or should/can we support this for v7 via an extension?
 - [ ] Add a generalized hooks pattern (Hooks for all the things)?
 - [ ] Upgrade to Solidity 6
+- [ ] Expose a public function for `isKeyManagerOrApproved`
