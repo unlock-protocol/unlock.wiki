@@ -86,8 +86,8 @@ When you have finished initial development, you're ready to submit a pull reques
 4. Your style and naming conventions adhere to the style used in the rest of the codebase.
 5. If your contribution adds new code, you have written tests in the `/unlock-app/src/__tests__` or `smart-contracts/test` folders that
    verifies the correctness of your code.
-6. when you run `npm run test` all tests pass. Our automated pre-acceptance tests will not allow us to merge a pull request with failing tests.
-7. likewise, be sure `npm run lint` has no errors, as these will also block merging of a pull request.
+6. when you run `yarn run test` all tests pass. Our automated pre-acceptance tests will not allow us to merge a pull request with failing tests.
+7. likewise, be sure `yarn run lint` has no errors, as these will also block merging of a pull request.
 
 When these conditions are satisfied, [submit a pull request](https://github.com/unlock-protocol/unlock/compare), with the
 following rules:
@@ -101,5 +101,4 @@ following rules:
 
 You may be asked to revise your code or other aspects of your pull request. This is an important part of the collaboration
 and one we take very seriously. Any feedback your code receives is directed towards helping your code fit seamlessly into
-the existing codebase, and not directed at you personally. We are excited for your contributions - please take our interactions
-with you as a reflection of this goal!
+the existing codebase, and not directed at you personally. We are excited for your contributions - please take our interactions with you as a reflection of this goal!
