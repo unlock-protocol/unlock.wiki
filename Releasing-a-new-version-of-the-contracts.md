@@ -12,6 +12,8 @@ The process is this:
 
 3. Create a new repo under `smart-contracts/published-npm-modules` in which we copy the compiled contract artifacts (`PublicLock.json` and `Unlock.json`). Make sure to update the `README` and `package.json` (look for examples in other previously packaged ABIs) . Include the change log and git commit id so that we can easily trace back the artifacts to a commit in the code. Also include the interfaces for PublicLock and Unlock, remembering to use un-pinned solidity versions, eg: `pragma solidity ^0.5.0;`.
 
+    - To get the commit log run `git log --format=oneline --abbrev-commit 36605755..a4bbbfc -- .\smart-contracts\`, updating the <revision range> to the appropriate commits for this version.
+
 4. Open a pull request and merge this in master.
 
 5. Publish the new npm mpdule: `npm publish`
