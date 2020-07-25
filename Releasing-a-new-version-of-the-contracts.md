@@ -1,7 +1,5 @@
 As we're adding features to the smart contracts, we need to make sure these changes are reflected in the whole application, without breaking the development flow.
 
-The process is this:
-
 # First stage: publishing a new abi package.
 
 1. Make the required changes to the smart contracts. Merge them into master.
@@ -65,7 +63,7 @@ module.exports = {
 
 18. Create a new openzeppelin session: `yarn zos session --network rinkeby --from <YOUR_ADDRESS_HERE> --expires 3600`. 
 
-[If this is a brand new deployment, you will first need to create the proxy contract with `yarn zos create unlock`]
+[If this is a brand new deployment, you will first need to create the proxy contract with `yarn zos create unlock`, and then call `initialize` on that contract, as well as optionally `configUnlock`.]
 
 19. Actually push/deploy the new implementation: ` yarn zos push`. 
 
