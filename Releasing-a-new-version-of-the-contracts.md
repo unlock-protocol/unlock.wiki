@@ -65,6 +65,8 @@ module.exports = {
 
 18. Create a new openzeppelin session: `yarn zos session --network rinkeby --from <YOUR_ADDRESS_HERE> --expires 3600`. 
 
+[If this is a brand new deployment, you will first need to create the proxy contract with `yarn zos create unlock`]
+
 19. Actually push/deploy the new implementation: ` yarn zos push`. 
 
 20. The next and final step aims at actually replacing the implementation in the proxy. In order to achieve this, we need to create a multisig transaction using one of our gnosis wallet (for [rinkeby](https://rinkeby.etherscan.io/address/0x04e855D82c079222d6bDBc041F6202d5A0137267#code) and/or [mainnet](https://etherscan.io/address/0xa39b44c4affbb56b76a1bf1d19eb93a5dfc2eba9). Go to https://wallet.gnosis.pm
