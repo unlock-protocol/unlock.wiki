@@ -18,7 +18,10 @@ We are first working on rinkeby.
    * 
 8. And oracle to Unlock
 
-Last (when everything works as expected): 9. Forfeit minter role for "know" address
+Last (when everything works as expected): 
+9. Forfeit minter role for "know" address
+10. Transfer ownership of UDT proxy to multisig
+
 
 After that we should be all set!
 Things to verify:
