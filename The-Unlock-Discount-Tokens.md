@@ -1,5 +1,8 @@
 # The Unlock Discount Tokens
 
+* **Status**: [partially implemented](https://github.com/unlock-protocol/unlock/wiki/The-Path-to-UDT!). You can earn Unlock Discount tokens today!
+* [Address](https://etherscan.io/token/0x90de74265a416e1393a450752175aed98fe11517)
+
 ## Definitions
 
 ### Lock
