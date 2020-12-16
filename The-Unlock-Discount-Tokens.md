@@ -80,7 +80,7 @@ With a freeze factor of 10,000 blocks per token, if Alice used her 2 tokens, she
 
 ### Growth of supply
 
-The supply of UDT is expected to grow as long as the network grows since each new referral will mint new tokens. However, it cannot grow as fast as the network itself because not all transactions can be referrals (renewals for example are not referrals). Furthermore, the growth of supply is capped by the growth of GDP. As GDP grows faster than the supply, each UDT becomes more valuable.
+The supply of UDT is expected to grow as long as the network grows since each new referral will mint new tokens. However, the growth of supply is capped by the growth of GDP. As GDP grows faster than the supply, each UDT becomes more valuable.
 
 ### Consuming discount
 
