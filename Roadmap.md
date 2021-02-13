@@ -36,6 +36,7 @@ Our goal for this milestone is July 1st 2021.
 
 # Support for more EVM chains
 
-Unlock is currently deployed on Rinkeby, Kovan as well as Ethereum's mainnet. We want to build an easy mechanism to deploy on side chains such as Xdai, Matic or even 3rd party chains that support the EVM. We should deploy Unlock on all of these chains thru a standardized script and make sure all of our front-end easily support any of the chains through injected wallets like MetaMask.
+Unlock is currently deployed on Rinkeby, Kovan as well as Ethereum's mainnet. I was able to deploy on xDAI but we may want to also deploy on other chains such as Matic or even 3rd party chains that support the EVM (Near?). 
+There are 2 challenges: Making sure our front-end can easily support any of these chains (maybe by just switching to the network of the wallet or indicating to users that they need to switch to a special one), as well as make sure that the side chains' UDT can share liquidity with the main chain's UDT. One approach to this might be to create pools of xUDT to UDT on Uniswap (mainnet) and add a feature to the mainnet Unlock contract which lets anyone burn xUDT for mainnet UDT (or burn mainnet UDT for xUDT) using the exchange rate set by the Uniswap pools.
 
 This is not a high priority project, and we are waiting for easy support in MetaMask for 3rd party chains before setting da date.
