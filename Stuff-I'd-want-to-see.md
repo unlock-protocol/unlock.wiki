@@ -14,4 +14,6 @@
 
 * Multi chain on checkout (locks can each be on different chains)
 
-
+# Unlock App
+* Wallet Connect
+* Unlock user accounts can toggle network
