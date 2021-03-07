@@ -17,3 +17,8 @@
 # Unlock App
 * Wallet Connect
 * Unlock user accounts can toggle network
+
+# tooling
+* Github actions
+* better dependency management
+* better integration tests
