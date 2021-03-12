@@ -25,9 +25,9 @@ Keys can be purchased by sending the required price to the corresponding lock (t
 
 This is the "factory" from which all locks are created. This contract keeps track of all locks created. It also keeps track of several other network-wide metrics (see below), as well as the ability to mine Unlock Discount Tokens upon key purchases.
 
-### Unlock Discount Tokens (UDT)
+### Unlock Tokens (UDT)
 
-These are Unlock native ERC20 tokens. They are minted progressively as the network grows (see below), and can be used for governance of the protocol or to claim discounts when purchasing keys. These tokens can be transferred like other ERC20 tokens, provided that they are not "frozen" (details below).
+These are Unlock native ERC20 tokens. They are minted progressively as the network grows (see below), and can be used for governance of the protocol or, possibly, to claim discounts when purchasing keys. These tokens can be transferred like other ERC20 tokens, provided that they are not "frozen" (details below).
 
 ### Unlock maintainer
 
@@ -35,12 +35,12 @@ The Unlock smart contract is upgradable in order to ensure that it can be improv
 
 ### GDP
 
-Sum of all transactions happening through all locks across the network. It is computed in Eth, based on exchange rates from [Uniswap](https://uniswap.exchange/). Keys whose currency does not have an Ethereum exchange pair are not taken into account in the GDP calculation and cannot benefit from discounts, nor grant discount tokens.
+Sum of all transactions happening through all locks across the network. It is computed in Eth, based on exchange rates from [Uniswap](https://uniswap.exchange/). Keys whose currency does not have an Ethereum exchange pair are not taken into account in the GDP calculation and cannot grant Unlock tokens.
 Note: the GDP can only grow (or stay stable if no one is purchasing keys anymore).
 
 ## Introduction
 
-The Unlock Discount Token (UDT) is an _optional_ token that exists to add incentives to actors who are willing to grow and use the Unlock protocol and network. Unlock Discount Tokens are granted as rewards upon key purchases to an address designated in the key purchase call. Unlock Discount Tokens can then be used for various purposes, such as governance (voting on protocol upgrades) or to claim discounts when purchasing keys. The Unlock Discount Tokens are never burnt and, even though there are more tokens printed as the network grows in %, their supply will grow less and less as the network reaches a large size.
+The Unlock Discount Token (UDT) is an _optional_ token that exists to add incentives to actors who are willing to grow and use the Unlock protocol and network. Unlock Discount Tokens are granted as rewards upon key purchases to an address designated in the key purchase call. UDT can then be used for various purposes, such as governance (voting on protocol upgrades) or to claim discounts when purchasing keys. The Unlock Tokens are never burnt and, even though there are more tokens printed as the network grows in %, their supply will grow less and less as the network reaches a large size.
 
 ## Earning UDT
 
@@ -64,11 +64,12 @@ In order to sustain the work of the team which is creating and maintaining the p
 
 ## Governance
 
-Unlock Discount Tokens will be used for governance. Eventually, protocol upgrades will be decided through voting with a system where votes are tied to UDT ownership). For this, we will leverage the upgradability nature of the Unlock contract so that only upgrades that have been approved by a majority of voters can be executed.
+Unlock Tokens will be used for governance. Eventually, protocol upgrades will be decided through voting with a system where votes are tied to UDT ownership). For this, we will leverage the upgradability nature of the Unlock contract so that only upgrades that have been approved by a majority of voters can be executed.
 
 ## Claiming discount through UDT
 
-When Alice purchases her next key, the lock contract will query the Unlock contract to determine if she can benefit from a discount. The discount that Alice can claim is based on her share of discount tokens and the total available discount on the network.
+We expect Unlock tokens to also be able to capture value from the network. One example of this is the ability to claim discounts on future purchases.
+When Alice purchases her next key, the lock contract will query the Unlock contract to determine if she can benefit from a discount. The discount that Alice can claim is based on her share of Unlock tokens and the total available discount on the network.
 
 We arbitrarily fix the maximum discount to 20% of the network GDP. The available discount is the maximum discount minus the amount of discount which was previously consumed. For example, if Alice owns 2 UDT and there is a total supply of 200 UDT and the GDP at the time of her purchase is 100Eth and only 5Eth has been consumed of the available discount, then she can claim a total of 0.15Eth in discount (1% of (20%*100 - 5)). If the item that she is purchasing is more than 0.15Eth, she then uses her 2 tokens. If the price of the items is less than 0.15th, we apply a pro-rata to calculate how many of her tokens she uses to claim the discount.
 
