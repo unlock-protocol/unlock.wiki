@@ -7,7 +7,7 @@ For technical documentation on how to *use* Unlock, please, check our developer 
 
 * [[Introduction to Unlock]]
 * [[The Unlock Products]]
-* [[The Unlock Discount Tokens]]
+* [[The Unlock Distributed Tokens]]
 * [[Roadmap]]
 * [[Frequently Asked Questions]]
 
