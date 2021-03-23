@@ -21,9 +21,9 @@ We are likely to use existing DAO libraries such as Aragon to provide this mecha
 
 Our goal for this milestone is May 31st 2021.
 
-# Support for more EVM chains
+# Support for more EVM chains and L2.
 
-Unlock is currently deployed on Rinkeby, Kovan as well as Ethereum's mainnet. I was able to deploy on xDAI but we may want to also deploy on other chains such as Matic or even 3rd party chains that support the EVM (Near?). 
+Unlock is currently deployed on Rinkeby, Kovan as well as Ethereum's mainnet. I was able to deploy on xDAI but we may want to also deploy on other chains such as Matic or even 3rd party chains that support the EVM (Near?) as well Optimism and other L2.
+
 There are 2 challenges: Making sure our front-end can easily support any of these chains (maybe by just switching to the network of the wallet or indicating to users that they need to switch to a special one), as well as make sure that the side chains' UDT can share liquidity with the main chain's UDT. One approach to this might be to create pools of xUDT to UDT on Uniswap (mainnet) and add a feature to the mainnet Unlock contract which lets anyone burn xUDT for mainnet UDT (or burn mainnet UDT for xUDT) using the exchange rate set by the Uniswap pools.
 Update: [we are now on xDAI](https://unlock-protocol.com/blog/xdai).
-This is not a high priority project, and we are waiting for easy support in MetaMask for 3rd party chains before setting da date.
