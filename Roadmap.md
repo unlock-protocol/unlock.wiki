@@ -19,24 +19,11 @@ At this point, protocol upgrades are still performed via Unlock Inc's multi-sig 
 There are several challenges to take into account: how can we guarantee that we have a 1 token/1 vote representation (people should not be able to transfer their tokens once they have voted!)? How are the upgrades to the governance mechanism (vote thresholds...) itself performed? etc. How are Unlocks' contract parameters changes (developer reward address, base gas price used to compute UDT minted... etc)?
 We are likely to use existing DAO libraries such as Aragon to provide this mechanism.
 
-Our goal for this milestone is March 31st 2021.
-
-
-# Decentralization of Unlock Inc.
-
-This is not contingent on the steps above, but for practical reasons, should happen after it. The Unlock Mutlisig is the current "maintainer" of the protocol and still holds a large portion of the Unlock Inc pre-mine. As we want to dissolve Unlock Inc, we should move into the next step by changing this multi-sig into a proper DAO, with "shares" being an approximate representation of the current Unlock Inc cap table. This DAO would still be the "maintainer" of the protocol and it would then receive the developer reward. As such, each DAO member should be able to withdraw their share of that reward. Similarly, the DAO members should be invited to vote on the Unlock DAO upgrade submissions and proposals.
-
 Our goal for this milestone is May 31st 2021.
-
-# Protocol upgrade to add discounts
-
-One of the core aspects of UDT is the ability of [token owners to claim discounts](https://github.com/unlock-protocol/unlock/wiki/The-Unlock-Discount-Tokens#claiming-discount-through-udt). We want this to be the first upgrade submitted once governance has been decentralized!
-
-Our goal for this milestone is July 1st 2021.
 
 # Support for more EVM chains
 
 Unlock is currently deployed on Rinkeby, Kovan as well as Ethereum's mainnet. I was able to deploy on xDAI but we may want to also deploy on other chains such as Matic or even 3rd party chains that support the EVM (Near?). 
 There are 2 challenges: Making sure our front-end can easily support any of these chains (maybe by just switching to the network of the wallet or indicating to users that they need to switch to a special one), as well as make sure that the side chains' UDT can share liquidity with the main chain's UDT. One approach to this might be to create pools of xUDT to UDT on Uniswap (mainnet) and add a feature to the mainnet Unlock contract which lets anyone burn xUDT for mainnet UDT (or burn mainnet UDT for xUDT) using the exchange rate set by the Uniswap pools.
-
+Update: [we are now on xDAI](https://unlock-protocol.com/blog/xdai).
 This is not a high priority project, and we are waiting for easy support in MetaMask for 3rd party chains before setting da date.
