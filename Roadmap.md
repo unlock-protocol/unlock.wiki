@@ -36,22 +36,22 @@ Update: [we are now on xDAI](https://unlock-protocol.com/blog/xdai).
 * Upgradable Locks by lock manager. Right now locks themselves are not upgradable. We could make them upgradable by their manager using OpenZeppelin.
 * Delegate basic ERC20/ERC721 approve for lock managers on behalf of locks (removing the need for beneficiary!) 
 
-# Locksmith
+## Locksmith
 
 * Multi chain on each env. Currently locksmith instances are 'chain specific'. We're making them agnostic.
 * Better Credit card support. Our goal is to enable credit card payment for every lock, in a permission-less way (self serve!)
 * better metadata support. Allowing lock owners to change metadata on their locks.
 
-# Paywall
+## Paywall
 
 * Multi chain on checkout (locks can each be on different chains)
 
-# Unlock App
+## Unlock App
 
 * Wallet Connect ✅
 * Unlock user accounts can toggle network.
 
-# Tooling
+## Tooling
 
 * Github actions to replace CircleCi.
 * Better dependency management (use of lerna and yarn workspaces)
