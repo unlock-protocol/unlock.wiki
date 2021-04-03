@@ -27,3 +27,32 @@ Unlock is currently deployed on Rinkeby, Kovan as well as Ethereum's mainnet. I 
 
 There are 2 challenges: Making sure our front-end can easily support any of these chains (maybe by just switching to the network of the wallet or indicating to users that they need to switch to a special one), as well as make sure that the side chains' UDT can share liquidity with the main chain's UDT. One approach to this might be to create pools of xUDT to UDT on Uniswap (mainnet) and add a feature to the mainnet Unlock contract which lets anyone burn xUDT for mainnet UDT (or burn mainnet UDT for xUDT) using the exchange rate set by the Uniswap pools.
 Update: [we are now on xDAI](https://unlock-protocol.com/blog/xdai).
+
+
+# Other areas worth exploring
+
+## Smart contracts
+
+* Upgradable Locks by lock manager. Right now locks themselves are not upgradable. We could make them upgradable by their manager using OpenZeppelin.
+* Delegate basic ERC20/ERC721 approve for lock managers on behalf of locks (removing the need for beneficiary!) 
+
+# Locksmith
+
+* Multi chain on each env. Currently locksmith instances are 'chain specific'. We're making them agnostic.
+* Better Credit card support. Our goal is to enable credit card payment for every lock, in a permission-less way (self serve!)
+* better metadata support. Allowing lock owners to change metadata on their locks.
+
+# Paywall
+
+* Multi chain on checkout (locks can each be on different chains)
+
+# Unlock App
+
+* Wallet Connect ✅
+* Unlock user accounts can toggle network.
+
+# Tooling
+
+* Github actions to replace CircleCi.
+* Better dependency management (use of lerna and yarn workspaces)
+* Better integration tests
