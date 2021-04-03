@@ -29,7 +29,7 @@ There are 2 challenges: Making sure our front-end can easily support any of thes
 Update: [we are now on xDAI](https://unlock-protocol.com/blog/xdai).
 
 
-# Other areas worth exploring
+# Others
 
 ## Smart contracts
 
