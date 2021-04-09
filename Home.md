@@ -16,7 +16,7 @@ For technical documentation on how to *use* Unlock, please, check our developer 
 * [[Getting Started]]
 * [Community Code of Conduct](https://github.com/unlock-protocol/unlock/blob/master/CODE_OF_CONDUCT.md)
 * [[How we work]]
-* [Projects](https://github.com/unlock-protocol/unlock/projects)
+* [Grants, bounties and matching](https://github.com/unlock-protocol/unlock/wiki/Unlock-Inc's-Treasury:-Grants,-bounties-and-matchings)
 
 
 
