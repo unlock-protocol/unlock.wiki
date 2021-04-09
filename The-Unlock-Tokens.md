@@ -54,7 +54,10 @@ Additionally, the reward is capped so that the growth of supply cannot be bigger
 
 ## Premine
 
-When UDT are released for the first time, there is a 1,000,000 UDT pre-mine. The goal of the premine is two-fold: create a Uniswap pool to set an early price on UDT, as well as ensure that the Unlock team initially retains control of the protocol. It is important to note that the premine is minimalistic. At the time of release, the Unlock GDP will be less than 400Eth. Given the network settings, we can expect that once the GDP has grown to 1600 Eth, the premine will account for less than half of the tokens in circulation (since the GDP will have been multiplied by 4, the UDT supply will have been multiplied by 2).
+When UDT are released for the first time, there is a 1,000,000 UDT pre-mine. There are multiple goal to the premine:
+1. create a Uniswap pool to set an early price on UDT, 
+2. ensure that the Unlock team initially retains control of the protocol,
+3. create programs to incentivize development (see [this page](https://github.com/unlock-protocol/unlock/wiki/Unlock-Inc's-Treasury:-Grants,-bounties-and-matchings))
 
 ## Developer reward
 
@@ -64,16 +67,9 @@ In order to sustain the work of the team which is creating and maintaining the p
 
 Unlock Tokens will be used for governance. Eventually, protocol upgrades will be decided through voting with a system where votes are tied to UDT ownership). For this, we will leverage the upgradability nature of the Unlock contract so that only upgrades that have been approved by a majority of voters can be executed.
 
-## Claiming discount through UDT
+## Future improvements
 
-We expect Unlock tokens to also be able to capture value from the network. One example of this is the ability to claim discounts on future purchases.
-When Alice purchases her next key, the lock contract will query the Unlock contract to determine if she can benefit from a discount. The discount that Alice can claim is based on her share of Unlock tokens and the total available discount on the network.
-
-We arbitrarily fix the maximum discount to 20% of the network GDP. The available discount is the maximum discount minus the amount of discount which was previously consumed. For example, if Alice owns 2 UDT and there is a total supply of 200 UDT and the GDP at the time of her purchase is 100Eth and only 5Eth has been consumed of the available discount, then she can claim a total of 0.15Eth in discount (1% of (20%*100 - 5)). If the item that she is purchasing is more than 0.15Eth, she then uses her 2 tokens. If the price of the items is less than 0.15th, we apply a pro-rata to calculate how many of her tokens she uses to claim the discount.
-
-Once Alice has used (some of) her tokens to claim a discount, she cannot claim another discount or transfer her tokens for a specific duration. That duration is based on a number of blocks per token called "freeze factor" and the number of tokens she actually used. At first, the freeze factor should be a fixed number that can be updated by the Unlock Maintainer, but we should eventually try to automate its calculation in a way that would maintain keep the available discount stable (in value or %).
-
-With a freeze factor of 10,000 blocks per token, if Alice used her 2 tokens, she cannot claim a discount or transfer her tokens for another 20,000 blocks.
+We expect the community to eventually control the protocol and its upgrades. These upgrades may include new functionality for the protocol itself, ways to reward token holder (maybe through discounts, or thru buy-back and burn mechanisms... etc).
 
 ## Economic incentives
 
@@ -81,6 +77,3 @@ With a freeze factor of 10,000 blocks per token, if Alice used her 2 tokens, she
 
 The supply of UDT is expected to grow as long as the network grows since each new referral will mint new tokens. However, the growth of supply is capped by the growth of GDP. As GDP grows faster than the supply, each UDT becomes more valuable.
 
-### Consuming discount
-
-On top of governance, the value of the discount tokens is based on the amount of available discount since each UDT holder can claim their share of the available discount. The available discount is based on the total available discount reduced by the previously consumed discounts. The total available discount grows proportionally with the GDP. If the rate of "consumption" of discount remains stable, since the supply of tokens increases slower, then the value of each token should increase.
