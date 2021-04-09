@@ -19,7 +19,3 @@ After this, we checked that everything worked as expected, by sending the follow
 # Release UDT governance
 
 In this step, we want to enable UDT holders to vote on upgrades. In practice this means we'll be moving away from the Unlock Inc Multisig toward some DAO where UDT represents "shares" and proposal (upgrades) are voted on by UDT holders.
-
-# Release UDT discount claims
-
-In this step, we want to enable UDT holders to receive discounts when they purchase keys on locks.
