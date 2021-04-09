@@ -1,4 +1,4 @@
-Our [Unlock Discount Tokens](https://github.com/unlock-protocol/unlock/wiki/The-Unlock-Discount-Tokens) will ensure the self-sustainability and full decentralization of the Unlock Protocol.
+Our [Unlock Discount Tokens](https://github.com/unlock-protocol/unlock/wiki/The-Unlock-Tokens) will ensure the self-sustainability and full decentralization of the Unlock Protocol.
 This doc explains the steps to reach a point where UDT are live on mainnet.
 
 # Release UDT minting
