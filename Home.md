@@ -18,17 +18,5 @@ For technical documentation on how to *use* Unlock, please, check our developer 
 * [[How we work]]
 * [Projects](https://github.com/unlock-protocol/unlock/projects)
 
-### Development Guides
-
-* [[Norms and Conventions]]
-* [[Front end principles]]
-* [[Releasing-a-new-version-of-the-contracts]]
-* [[Running Unlock in dev]]
-* [[Running tests]]
-* [Integration Test Thinking](https://github.com/unlock-protocol/unlock/wiki/Integration-Test-Thinking)
-
-## Design
-* [[Unlock Product Design]]
-* Design Library & Resources — WIP
 
 
