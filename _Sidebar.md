@@ -14,7 +14,5 @@
   * [[How we work]]
   * [Project milestones](https://github.com/unlock-protocol/unlock/projects)
   * [[Running Unlock in dev]]
-  * [[Running tests]]
   * [[Releasing a new version of the contracts]]
-  * [[Supporting a New Network]]
  
