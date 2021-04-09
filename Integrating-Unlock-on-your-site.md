@@ -1,1 +1,0 @@
-This page has been replaced by our main documentation website at [https://docs.unlock-protocol.com/](https://docs.unlock-protocol.com/).
