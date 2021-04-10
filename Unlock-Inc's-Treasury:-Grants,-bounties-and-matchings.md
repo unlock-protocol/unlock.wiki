@@ -15,8 +15,13 @@ Additionally, these grants will all be subject to vesting using smart contracts 
 Past grants:
 - [SwordyBot](https://swordybot.com/) (discord bot)
 
-On-going grants:
+On-going grants or RFP:
 - Discourse integration
+- Telegram bot
+- CollabLand integration
+- Shopify app
+- Wordpress plugin improved
+- Twitch
 
 We will publish Requests for Proposals where we describe what we expect some specific integrations to be, as well as assess any proposal coming from the community.
 
