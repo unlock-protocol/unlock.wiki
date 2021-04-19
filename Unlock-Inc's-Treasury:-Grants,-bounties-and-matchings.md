@@ -21,7 +21,7 @@ On-going grants or RFP:
 - CollabLand integration
 - Shopify app
 - Wordpress plugin improved
-- Twitch
+- Twitch/Youtube/Vimeo (thru StramLabs)
 
 We will publish Requests for Proposals where we describe what we expect some specific integrations to be, as well as assess any proposal coming from the community.
 
