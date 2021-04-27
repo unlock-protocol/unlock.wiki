@@ -44,11 +44,14 @@ There are 2 challenges:
 ## Paywall
 
 * Multi chain on checkout (locks can each be on different chains)
+* "stronger" security requirement (ask user to sign a message to verify they actually own the address)
 
 ## Unlock App
 
 * Wallet Connect ✅
 * Unlock user accounts can toggle network.
+* grant memberships UI
+* UI to set NFT metadata (image)
 
 ## Tooling
 
