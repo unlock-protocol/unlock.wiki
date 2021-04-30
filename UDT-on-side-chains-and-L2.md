@@ -8,6 +8,8 @@ The tokens transferred to the side chain will then be assigned to the Unlock con
 
 Using this approach we guarantee that no new supply is added to the circulating supply unless it was "earned" by users, while still being able to incentivize adoption on side chains. It would also be possible, through governance again, to "top up" the tokens distributed by a side chain if token holders wanted to drive adoption.
 
+Users who have earned side chain UDT are welcome to bring these UDT back to the main-net network if they want to participate in governance there, or can transfer them to any of the other side chains. 
+
 Formula (note: the same mechanism limiting the amount of tokens minted to gas spent applies here).
 If the side chain has an available supply of N to distribute. If the GDP on the supply is G and a new key purchase contribute k%, then the amount of tokens distributed will be k%/2 * N.
 
