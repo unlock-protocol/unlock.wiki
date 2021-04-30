@@ -74,6 +74,7 @@ We expect the community to eventually control the protocol and its upgrades. The
 ## Multi-chain support
 
 We believe the Unlock Protocol can (and will) be deployed on any EVM-compatible chain or environment. As such, each of these deployment will have its own version of UDT. However, the canonical instance of UDT will be deployed on the Ethereum main-net and our goal is to build mechanisms to peg the side-chains UDT to the UDT on the mainnet.
+Details of the mechanism to enable side chains to also reward adoption with UDT [can be found on this page](https://github.com/unlock-protocol/unlock/wiki/UDT-on-side-chains-and-L2).
 
 ## Economic incentives
 
