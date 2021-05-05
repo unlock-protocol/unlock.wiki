@@ -35,11 +35,4 @@ As the protocol is gaining adoption, we want to offer disproportionate rewards t
 
 # Grant applications
 
-<script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/shell.js"></script>
-<script>
-  hbspt.forms.create({
-	region: "na1",
-	portalId: "19942922",
-	formId: "80074b80-d384-48d0-9627-d6c9c4250033"
-});
-</script>
+Interested? [Please apply for a grant now](https://share.hsforms.com/1gAdLgNOESNCWJ9bJxCUAMwbvg22).
