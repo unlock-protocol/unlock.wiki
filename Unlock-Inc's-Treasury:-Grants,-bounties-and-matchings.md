@@ -32,3 +32,14 @@ In some cases, people will perform single actions for the protocol which will ha
 # Matching
 
 As the protocol is gaining adoption, we want to offer disproportionate rewards to early adopters. The protocol itself has a minting curve which is logarithmic, which means early rewards will be larger than late rewards. However, we also want to allocate a non-trivial part of our treasury to "matchings". Our goal is to link rewards to performances. These matchings are limited in volume and time (first of any limit reached).
+
+# Grant applications
+
+<script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/shell.js"></script>
+<script>
+  hbspt.forms.create({
+	region: "na1",
+	portalId: "19942922",
+	formId: "80074b80-d384-48d0-9627-d6c9c4250033"
+});
+</script>
