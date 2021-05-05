@@ -1,7 +1,6 @@
 # Welcome to the Unlock Protocol wiki!
 
-Here are some documents about Unlock.
-For technical documentation on how to *use* Unlock, please, check our developer documentation site at [https://docs.unlock-protocol.com/](https://docs.unlock-protocol.com/)
+⚠️ We are in the process of moving our documentation to [docs.unlock-protocol.com](https://docs.unlock-protocol.com).
 
 ## About Unlock Protocol
 
