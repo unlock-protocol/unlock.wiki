@@ -1,3 +1,5 @@
+As of May 5th, [moved to official documentation website](https://docs.unlock-protocol.com/governance/the-unlock-token/side-chains-and-layer-2).
+
 Unlock tokens are deployed on the main Ethereum network. We consider them to be the "main" UDT. Due to current gas prices, purchasing Unlock members on the Ethereum main-net is not economically "viable". For this reason, we have deployed the Unlock protocol on the xDAI side chain and we will soon deploy it on several more layer 2 and side chains. However, in the current state, users of Unlock on xDAI cannot earn UDT from the main chain.
 
 This document exposes the approach we will be taking to allow all users of Unlock, on any side chain, to earn UDT.
