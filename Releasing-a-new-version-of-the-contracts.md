@@ -1,6 +1,6 @@
 As we're adding features to the smart contracts, we need to make sure these changes are reflected in the whole application, without breaking the development flow.
 
-Multisig wallets: 
+Unlock Inc. multisig wallets: 
 - Mainnet: `0xa39b44c4AFfbb56b76a1BF1d19Eb93a5DfC2EBA9`
 - Rinkeby: `0x04e855D82c079222d6bDBc041F6202d5A0137267`
 - Xdai: `0xAD9e1Bde1F853f1954Eb3060f4e3662FD2Df4B39`
