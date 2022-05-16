@@ -1,1 +1,0 @@
-Please refer to the [README section of our repo for this](https://github.com/unlock-protocol/unlock#getting-started).
